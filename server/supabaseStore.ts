@@ -28,7 +28,9 @@ import {
 } from './types.ts';
 import type { FullDatabaseState } from './sqliteStore.ts';
 
-const DEFAULT_BACKUP_DIR = path.resolve(process.cwd(), 'data', 'backups');
+const DEFAULT_BACKUP_DIR = process.env.VERCEL
+  ? path.join('/tmp', 'cbt46-backups')
+  : path.resolve(process.cwd(), 'data', 'backups');
 
 function parseJsonValue<T>(val: any, fallback: T): T {
   if (val === null || val === undefined) return fallback;

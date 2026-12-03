@@ -49,7 +49,9 @@ export interface FullDatabaseState {
   announcements?: SchoolAnnouncement[];
 }
 
-const DEFAULT_DATA_DIR = path.resolve(process.cwd(), 'data');
+const DEFAULT_DATA_DIR = process.env.VERCEL
+  ? path.join('/tmp', 'cbt46-data')
+  : path.resolve(process.cwd(), 'data');
 
 export class SqliteStore {
   private dbPath: string;

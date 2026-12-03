@@ -201,6 +201,18 @@ app.use('/api', async (req: Request, res: Response, next: NextFunction) => {
   if (req.path === '/health') return next();
   try {
     await db.ensureReady();
+    if (process.env.VERCEL && ['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method)) {
+      const origJson = res.json.bind(res);
+      let flushed = false;
+      res.json = ((body?: any) => {
+        if (flushed) return origJson(body);
+        flushed = true;
+        db.flush()
+          .catch((err) => console.error('[Vercel] Flush error:', err))
+          .finally(() => origJson(body));
+        return res;
+      }) as any;
+    }
     return next();
   } catch (err) {
     console.error('Database initialization error:', err);
@@ -2861,4 +2873,9 @@ async function startServer() {
   });
 }
 
-startServer();
+if (!process.env.VERCEL) {
+  startServer();
+}
+
+export { app };
+export default app;

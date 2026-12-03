@@ -1,0 +1,2956 @@
+{
+  "format": "cbt46-snapshot-v1",
+  "exportedAt": "2026-12-03T00:10:56.516Z",
+  "state": {
+    "users": [
+      {
+        "id": "usr_admin_01",
+        "username": "admin",
+        "email": "admin@smkn46jkt.sch.id",
+        "fullName": "Administrator CBT 46",
+        "role": "admin",
+        "status": "active",
+        "schoolId": "ADM-001",
+        "passwordHash": "$2b$10$mTg2JV3PDRy9azcs9SEj8.wZ0b9UPbEgcsw.BhPWvtxwNLaspoGPK",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-03T00:10:55.125Z"
+      },
+      {
+        "id": "usr_admin_02",
+        "username": "mhmmdhabibi",
+        "email": "mhmmdhabibi100@gmail.com",
+        "fullName": "Muhammad Habibi",
+        "role": "admin",
+        "status": "active",
+        "schoolId": "ADM-002",
+        "passwordHash": "$2b$10$mTg2JV3PDRy9azcs9SEj8.wZ0b9UPbEgcsw.BhPWvtxwNLaspoGPK",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null,
+        "lastLoginAt": null
+      },
+      {
+        "id": "usr_teacher_01",
+        "username": "guru.budi",
+        "email": "budi.santoso@smkn46jkt.sch.id",
+        "fullName": "Budi Santoso, S.Kom",
+        "role": "teacher",
+        "status": "active",
+        "schoolId": "NIP-19850101",
+        "passwordHash": "$2b$10$01DeUgEi1gjXN1tcEOfmK.Inlcn6EUvdxtkYaTStKtLJsNEdyXHP.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-03T00:10:54.985Z"
+      },
+      {
+        "id": "usr_teacher_02",
+        "username": "guru.dewi",
+        "email": "dewi.lestari@smkn46jkt.sch.id",
+        "fullName": "Dewi Lestari, S.Pd",
+        "role": "teacher",
+        "status": "active",
+        "schoolId": "NIP-19880315",
+        "passwordHash": "$2b$10$01DeUgEi1gjXN1tcEOfmK.Inlcn6EUvdxtkYaTStKtLJsNEdyXHP.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null,
+        "lastLoginAt": null
+      },
+      {
+        "id": "usr_student_01",
+        "username": "siswa.ahmad",
+        "email": "ahmad.fauzi@siswa.smkn46jkt.sch.id",
+        "fullName": "Ahmad Fauzi",
+        "role": "student",
+        "status": "active",
+        "schoolId": "54201",
+        "className": "XII RPL 1",
+        "passwordHash": "$2b$10$C8MnlOsvqS/CI4hVB1WM/uHjwLR4BiAosIhtMWD7Ao.Y43cHxRo1m",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-03T00:10:54.852Z"
+      },
+      {
+        "id": "usr_student_02",
+        "username": "siswa.siti",
+        "email": "siti.rahma@siswa.smkn46jkt.sch.id",
+        "fullName": "Siti Rahmawati",
+        "role": "student",
+        "status": "active",
+        "schoolId": "54202",
+        "className": "XII DKV 1",
+        "passwordHash": "$2b$10$C8MnlOsvqS/CI4hVB1WM/uHjwLR4BiAosIhtMWD7Ao.Y43cHxRo1m",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null,
+        "lastLoginAt": null
+      },
+      {
+        "id": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "email": "guru_test_957692@smkn46.sch.id",
+        "fullName": "Guru Uji Satu",
+        "role": "teacher",
+        "status": "active",
+        "passwordHash": "$2b$10$WgXvd0yA38LkN/7SSfnab.AiN8nU6q3LJG3wHK3GDJim3sOaq/RtG",
+        "createdAt": "2026-12-02T14:49:18.721Z",
+        "updatedAt": "2026-12-02T14:49:18.721Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-02T14:49:19.124Z"
+      },
+      {
+        "id": "usr_1796222958822_nm2r8",
+        "username": "guru2_test_957692",
+        "email": "guru2_test_957692@smkn46.sch.id",
+        "fullName": "Guru Uji Dua",
+        "role": "teacher",
+        "status": "active",
+        "passwordHash": "$2b$10$2SYYE/8yJ8jjwmU7fchCtuoDq6Sgr.h6IxqAmDVzRun5PSh3JiIGi",
+        "createdAt": "2026-12-02T14:49:18.822Z",
+        "updatedAt": "2026-12-02T14:49:18.822Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-02T14:49:19.222Z"
+      },
+      {
+        "id": "usr_1796222958923_5z4vd",
+        "username": "stu_957692",
+        "email": "stu_957692@smkn46.sch.id",
+        "fullName": "Siswa Uji RPL",
+        "role": "student",
+        "status": "active",
+        "schoolId": "88957692",
+        "className": "XII RPL 1",
+        "passwordHash": "$2b$10$DmTIZ4CWnLTixie4Z5s7M.WhtcJwIcN5txa0wiR6N7ygQ6rrbguGi",
+        "createdAt": "2026-12-02T14:49:18.923Z",
+        "updatedAt": "2026-12-02T14:49:18.923Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-02T14:49:19.323Z"
+      },
+      {
+        "id": "usr_1796222959025_rsly3",
+        "username": "stu_inact_957692",
+        "email": "stu_inact_957692@smkn46.sch.id",
+        "fullName": "Siswa Nonaktif",
+        "role": "student",
+        "status": "inactive",
+        "schoolId": "89957692",
+        "className": "XII RPL 1",
+        "passwordHash": "$2b$10$GhjzMKqM2yy9IVr1gDAS3uKYaRYf3uMymZdnzF5ey1xqdXz/TKI.m",
+        "createdAt": "2026-12-02T14:49:19.025Z",
+        "updatedAt": "2026-12-02T14:49:19.025Z",
+        "deletedAt": null,
+        "lastLoginAt": null
+      },
+      {
+        "id": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "email": "guru_test_653939@smkn46.sch.id",
+        "fullName": "Guru Uji Satu",
+        "role": "teacher",
+        "status": "active",
+        "passwordHash": "$2b$10$K0QNJqTBrc/8c6Ry1ASrA.8ekl9S9By3Qa8sZx.PhsJPZC9qjJvG2",
+        "createdAt": "2026-12-03T00:10:55.381Z",
+        "updatedAt": "2026-12-03T00:10:55.381Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-03T00:10:55.893Z"
+      },
+      {
+        "id": "usr_1796256655509_8fcv0",
+        "username": "guru2_test_653939",
+        "email": "guru2_test_653939@smkn46.sch.id",
+        "fullName": "Guru Uji Dua",
+        "role": "teacher",
+        "status": "active",
+        "passwordHash": "$2b$10$b6.m7RQPzhIhxegiNhWbC.2WlbhZNgBB6xPwSoEAMXz8Tg6sM86OK",
+        "createdAt": "2026-12-03T00:10:55.509Z",
+        "updatedAt": "2026-12-03T00:10:55.509Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-03T00:10:56.018Z"
+      },
+      {
+        "id": "usr_1796256655638_fflmd",
+        "username": "stu_653939",
+        "email": "stu_653939@smkn46.sch.id",
+        "fullName": "Siswa Uji RPL",
+        "role": "student",
+        "status": "active",
+        "schoolId": "88653939",
+        "className": "XII RPL 1",
+        "passwordHash": "$2b$10$R2cqScXwi.F2gtpqkUrBYuUnR0fqGG/TAx9BtUxpDAY7rKudqXqa6",
+        "createdAt": "2026-12-03T00:10:55.638Z",
+        "updatedAt": "2026-12-03T00:10:55.638Z",
+        "deletedAt": null,
+        "lastLoginAt": "2026-12-03T00:10:56.147Z"
+      },
+      {
+        "id": "usr_1796256655768_d5njh",
+        "username": "stu_inact_653939",
+        "email": "stu_inact_653939@smkn46.sch.id",
+        "fullName": "Siswa Nonaktif",
+        "role": "student",
+        "status": "inactive",
+        "schoolId": "89653939",
+        "className": "XII RPL 1",
+        "passwordHash": "$2b$10$XiuHjN4TvoABDWW3JLQz8ueQgFIFh2VuU/e2obdCRzr8.1Up7zyEy",
+        "createdAt": "2026-12-03T00:10:55.768Z",
+        "updatedAt": "2026-12-03T00:10:55.768Z",
+        "deletedAt": null,
+        "lastLoginAt": null
+      }
+    ],
+    "classes": [
+      {
+        "id": "cls_001",
+        "name": "XII RPL 1",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_002",
+        "name": "XII RPL 2",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_003",
+        "name": "XI RPL 1",
+        "gradeLevel": "XI",
+        "major": "RPL",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_004",
+        "name": "XII DKV 1",
+        "gradeLevel": "XII",
+        "major": "DKV",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_005",
+        "name": "XII MP 1",
+        "gradeLevel": "XII",
+        "major": "MP",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_006",
+        "name": "XI AKL 1",
+        "gradeLevel": "XI",
+        "major": "AKL",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_007",
+        "name": "XII BR 1",
+        "gradeLevel": "XII",
+        "major": "BR",
+        "homeroomTeacher": "",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "cls_1796256656510_djo4",
+        "name": "XII TEMP TEST",
+        "gradeLevel": "XII",
+        "major": "AKL",
+        "createdAt": "2026-12-03T00:10:56.510Z",
+        "updatedAt": "2026-12-03T00:10:56.510Z",
+        "deletedAt": null
+      }
+    ],
+    "departments": [
+      {
+        "id": "dept_dkv",
+        "code": "DKV",
+        "name": "Desain Komunikasi Visual",
+        "description": "Kompetensi keahlian desain grafis, ilustrasi, fotografi, dan produksi multimedia kreatif.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "dept_mp",
+        "code": "MP",
+        "name": "Manajemen Perkantoran",
+        "description": "Kompetensi keahlian administrasi perkantoran digital, korespondensi, dan kearsipan modern.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "dept_rpl",
+        "code": "RPL",
+        "name": "Rekayasa Perangkat Lunak",
+        "description": "Kompetensi keahlian pemrograman web, aplikasi mobile, basis data, dan rekayasa perangkat lunak.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "dept_br",
+        "code": "BR",
+        "name": "Bisnis Retail",
+        "description": "Kompetensi keahlian manajemen ritel, pemasaran digital, dan pelayanan pelanggan.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "dept_akl",
+        "code": "AKL",
+        "name": "Akuntansi dan Keuangan Lembaga",
+        "description": "Kompetensi keahlian akuntansi keuangan, perpajakan, dan pengelolaan administrasi lembaga.",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      }
+    ],
+    "refreshTokens": [
+      {
+        "id": "rtk_1796222073284_5imzx",
+        "userId": "usr_student_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl9zdHVkZW50XzAxIiwiaWF0IjoxNzk2MjIyMDczLCJleHAiOjE3OTY4MjY4NzN9.USwChbZFeb8lEZSHBbwt-0CN4K1UPXjwx1VhsFqrEXM",
+        "expiresAt": "2026-12-09T14:34:33.284Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:34:33.284Z",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ipAddress": "103.78.115.244"
+      },
+      {
+        "id": "rtk_1796222102578_x17y0",
+        "userId": "usr_admin_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl9hZG1pbl8wMSIsImlhdCI6MTc5NjIyMjEwMiwiZXhwIjoxNzk2ODI2OTAyfQ.N0nOI_Hz11o7YDaDF4U50nswiMazL9eUHbCKxUUap4k",
+        "expiresAt": "2026-12-09T14:35:02.578Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:35:02.578Z",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ipAddress": "103.78.115.244"
+      },
+      {
+        "id": "rtk_1796222958319_of2yy",
+        "userId": "usr_student_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl9zdHVkZW50XzAxIiwiaWF0IjoxNzk2MjIyOTU4LCJleHAiOjE3OTY4Mjc3NTh9.jF2WXxWsI1hqw9ApLXTk9MOiOhbkxPE8KsVdEdmI0IY",
+        "expiresAt": "2026-12-09T14:49:18.319Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:49:18.319Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796222958426_gffsm",
+        "userId": "usr_teacher_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl90ZWFjaGVyXzAxIiwiaWF0IjoxNzk2MjIyOTU4LCJleHAiOjE3OTY4Mjc3NTh9.c47cJAz54z-E5G5Bf9pDb80gdQUTZy6hfx6WoZ4tfgU",
+        "expiresAt": "2026-12-09T14:49:18.426Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:49:18.426Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796222958525_s542v",
+        "userId": "usr_admin_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl9hZG1pbl8wMSIsImlhdCI6MTc5NjIyMjk1OCwiZXhwIjoxNzk2ODI3NzU4fQ.QLzWwoZaseQXNJFEFGSpHZdgfJXLH8ryeix6H3cgR5c",
+        "expiresAt": "2026-12-09T14:49:18.525Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:49:18.525Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796222959124_e20wh",
+        "userId": "usr_1796222958721_4e36j",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl8xNzk2MjIyOTU4NzIxXzRlMzZqIiwiaWF0IjoxNzk2MjIyOTU5LCJleHAiOjE3OTY4Mjc3NTl9.hUhnLHOGOJcz7J98iU8dnp3Xx5Gh4GGA5VdhiyUgAMk",
+        "expiresAt": "2026-12-09T14:49:19.124Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:49:19.124Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796222959221_yymgt",
+        "userId": "usr_1796222958822_nm2r8",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl8xNzk2MjIyOTU4ODIyX25tMnI4IiwiaWF0IjoxNzk2MjIyOTU5LCJleHAiOjE3OTY4Mjc3NTl9.5O-v3RCnmR0t9m9EKpyCPGCNkyD07vhP1pioac2BKts",
+        "expiresAt": "2026-12-09T14:49:19.221Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:49:19.221Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796222959322_mu3xx",
+        "userId": "usr_1796222958923_5z4vd",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl8xNzk2MjIyOTU4OTIzXzV6NHZkIiwiaWF0IjoxNzk2MjIyOTU5LCJleHAiOjE3OTY4Mjc3NTl9.6lidKxImAFiFjDTGJlJYjfeY0hrj9YW_l-rNXv7Byx0",
+        "expiresAt": "2026-12-09T14:49:19.322Z",
+        "revoked": false,
+        "createdAt": "2026-12-02T14:49:19.322Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796256654852_6wt6b",
+        "userId": "usr_student_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl9zdHVkZW50XzAxIiwiaWF0IjoxNzk2MjU2NjU0LCJleHAiOjE3OTY4NjE0NTR9.Q7Gzb9bB9WHlVlE1eew51mkkpZKCQF3dmTHqDeIKbfc",
+        "expiresAt": "2026-12-10T00:10:54.851Z",
+        "revoked": false,
+        "createdAt": "2026-12-03T00:10:54.852Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796256654984_3wry5",
+        "userId": "usr_teacher_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl90ZWFjaGVyXzAxIiwiaWF0IjoxNzk2MjU2NjU0LCJleHAiOjE3OTY4NjE0NTR9.d8Sa9yZR6CKD7FmSLA0LEUELXvTX4QxrzH1oAfpM4WE",
+        "expiresAt": "2026-12-10T00:10:54.984Z",
+        "revoked": false,
+        "createdAt": "2026-12-03T00:10:54.984Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796256655125_7fqn0",
+        "userId": "usr_admin_01",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl9hZG1pbl8wMSIsImlhdCI6MTc5NjI1NjY1NSwiZXhwIjoxNzk2ODYxNDU1fQ.-xuyPHKaneOH3wdyZFbd58ujoN3q9WpqL0b09L1UXqs",
+        "expiresAt": "2026-12-10T00:10:55.125Z",
+        "revoked": false,
+        "createdAt": "2026-12-03T00:10:55.125Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796256655893_lt0oo",
+        "userId": "usr_1796256655381_z1a6w",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl8xNzk2MjU2NjU1MzgxX3oxYTZ3IiwiaWF0IjoxNzk2MjU2NjU1LCJleHAiOjE3OTY4NjE0NTV9.foK8emOoRlfp9ZIaKH3qKGPpcf-1V-0QFpcVLKmCRSQ",
+        "expiresAt": "2026-12-10T00:10:55.893Z",
+        "revoked": false,
+        "createdAt": "2026-12-03T00:10:55.893Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796256656017_yhqa2",
+        "userId": "usr_1796256655509_8fcv0",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl8xNzk2MjU2NjU1NTA5XzhmY3YwIiwiaWF0IjoxNzk2MjU2NjU2LCJleHAiOjE3OTY4NjE0NTZ9.LGF39OUMFaA0Wf7BJmKiTK_8kItMJJedu_-UhAT4yT8",
+        "expiresAt": "2026-12-10T00:10:56.017Z",
+        "revoked": false,
+        "createdAt": "2026-12-03T00:10:56.017Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      },
+      {
+        "id": "rtk_1796256656146_dm2h3",
+        "userId": "usr_1796256655638_fflmd",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6InVzcl8xNzk2MjU2NjU1NjM4X2ZmbG1kIiwiaWF0IjoxNzk2MjU2NjU2LCJleHAiOjE3OTY4NjE0NTZ9.-5P_f3CiQePKIPQSe8WdaA2RhhO5DO6UcKT_vlSqDSs",
+        "expiresAt": "2026-12-10T00:10:56.146Z",
+        "revoked": false,
+        "createdAt": "2026-12-03T00:10:56.146Z",
+        "userAgent": "node",
+        "ipAddress": "127.0.0.1"
+      }
+    ],
+    "auditLogs": [
+      {
+        "id": "aud_1796256656510_npyw",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_CLASS",
+        "resource": "CLASSES",
+        "resourceId": "cls_1796256656510_djo4",
+        "details": "Menambahkan kelas baru: XII TEMP TEST (AKL)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.510Z"
+      },
+      {
+        "id": "aud_1796256656507_r432",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_DATABASE_BACKUP",
+        "resource": "SYSTEM_BACKUP",
+        "resourceId": "cbt46_backup_2026-12-03T00-10-56-503Z_test_suite.json",
+        "details": "Membuat cadangan database: cbt46_backup_2026-12-03T00-10-56-503Z_test_suite.json (100500 bytes)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.507Z"
+      },
+      {
+        "id": "aud_1796256656493_u1o6",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "PUBLISH_EXAM_GRADE",
+        "resource": "EXAM_RESULTS",
+        "resourceId": "res_1796256656480_no1xs",
+        "details": "Mempublikasikan nilai ujian siswa \"Siswa Uji RPL\" (Ujian Akhir RPL 653939) - Skor: 100",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.493Z"
+      },
+      {
+        "id": "aud_1796256656481_zdwa",
+        "userId": "usr_1796256655638_fflmd",
+        "username": "stu_653939",
+        "action": "SUBMIT_EXAM",
+        "resource": "EXAM_ATTEMPT",
+        "resourceId": "att_1796256656466_doih",
+        "details": "Siswa mengumpulkan lembar jawaban ujian \"Ujian Akhir RPL 653939\". Skor: 100/100 (100%)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.481Z"
+      },
+      {
+        "id": "aud_1796256656467_flsq",
+        "userId": "usr_1796256655638_fflmd",
+        "username": "stu_653939",
+        "action": "START_EXAM_ATTEMPT",
+        "resource": "EXAM_ATTEMPT",
+        "resourceId": "att_1796256656466_doih",
+        "details": "Siswa memulai pengerjaan ujian \"Ujian Akhir RPL 653939\" (Sisa waktu: 59 menit)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.467Z"
+      },
+      {
+        "id": "aud_1796256656462_a8bt",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "UPDATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796256656444_o3dk",
+        "details": "Memperbarui konfigurasi jadwal sesi \"Sesi RPL 653939\" (Status: active)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.462Z"
+      },
+      {
+        "id": "aud_1796256656452_l6nx",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796256656452_wbkv",
+        "details": "Menjadwalkan sesi ujian: \"Sesi Khusus DKV 653939\" untuk ujian Ujian Akhir RPL 653939",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.452Z"
+      },
+      {
+        "id": "aud_1796256656449_ywtr",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796256656449_g93i",
+        "details": "Menjadwalkan sesi ujian: \"Sesi Mendatang 653939\" untuk ujian Ujian Akhir RPL 653939",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.449Z"
+      },
+      {
+        "id": "aud_1796256656445_8frq",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796256656444_o3dk",
+        "details": "Menjadwalkan sesi ujian: \"Sesi RPL 653939\" untuk ujian Ujian Akhir RPL 653939",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.445Z"
+      },
+      {
+        "id": "aud_1796256656311_orlu",
+        "userId": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "action": "CREATE_EXAM",
+        "resource": "EXAMS",
+        "resourceId": "exm_1796256656310_mlc0",
+        "details": "Membuat paket ujian baru: \"Ujian Akhir RPL 653939\" (Pemrograman Web & Perangkat Bergerak)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.311Z"
+      },
+      {
+        "id": "aud_1796256656181_6aeh",
+        "userId": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796256656180_vx8n",
+        "details": "Membuat soal baru (SHORT_ANSWER) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.181Z"
+      },
+      {
+        "id": "aud_1796256656178_q1jx",
+        "userId": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796256656178_6bqa",
+        "details": "Membuat soal baru (TRUE_FALSE) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.178Z"
+      },
+      {
+        "id": "aud_1796256656175_uyxb",
+        "userId": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796256656175_f3fe",
+        "details": "Membuat soal baru (MULTIPLE_CHOICE) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.175Z"
+      },
+      {
+        "id": "aud_1796256656173_84py",
+        "userId": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796256656172_b2xi",
+        "details": "Membuat soal baru (SINGLE_CHOICE) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.173Z"
+      },
+      {
+        "id": "aud_1796256656147_cr9s",
+        "userId": "usr_1796256655638_fflmd",
+        "username": "stu_653939",
+        "action": "STUDENT_DASHBOARD_LOGIN",
+        "resource": "AUTH",
+        "details": "Siswa Siswa Uji RPL (NIS: 88653939) masuk ke Dashboard Siswa CBT 46",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.147Z"
+      },
+      {
+        "id": "aud_1796256656018_9sd3",
+        "userId": "usr_1796256655509_8fcv0",
+        "username": "guru2_test_653939",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai TEACHER (Guru Uji Dua)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.018Z"
+      },
+      {
+        "id": "aud_1796256655894_ijjw",
+        "userId": "usr_1796256655381_z1a6w",
+        "username": "guru_test_653939",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai TEACHER (Guru Uji Satu)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.894Z"
+      },
+      {
+        "id": "aud_1796256655768_sqkx",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796256655768_d5njh",
+        "details": "Membuat pengguna baru: stu_inact_653939 (Siswa Nonaktif) sebagai STUDENT",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.768Z"
+      },
+      {
+        "id": "aud_1796256655638_ok2d",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796256655638_fflmd",
+        "details": "Membuat pengguna baru: stu_653939 (Siswa Uji RPL) sebagai STUDENT",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.638Z"
+      },
+      {
+        "id": "aud_1796256655509_gsma",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796256655509_8fcv0",
+        "details": "Membuat pengguna baru: guru2_test_653939 (Guru Uji Dua) sebagai TEACHER",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.509Z"
+      },
+      {
+        "id": "aud_1796256655381_4z24",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796256655381_z1a6w",
+        "details": "Membuat pengguna baru: guru_test_653939 (Guru Uji Satu) sebagai TEACHER",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.381Z"
+      },
+      {
+        "id": "aud_1796256655252_kgf8",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "LOGIN_FAILED",
+        "resource": "AUTH",
+        "details": "Password tidak cocok untuk akun: admin",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.252Z"
+      },
+      {
+        "id": "aud_1796256655126_c6zt",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai ADMIN (Administrator CBT 46)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:55.126Z"
+      },
+      {
+        "id": "aud_1796256654985_f92k",
+        "userId": "usr_teacher_01",
+        "username": "guru.budi",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai TEACHER (Budi Santoso, S.Kom)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:54.985Z"
+      },
+      {
+        "id": "aud_1796256654852_sqmj",
+        "userId": "usr_student_01",
+        "username": "siswa.ahmad",
+        "action": "STUDENT_DASHBOARD_LOGIN",
+        "resource": "AUTH",
+        "resourceId": "sch_demo_rpl_upcoming",
+        "details": "Siswa Ahmad Fauzi (NIS: 54201) masuk ke Dashboard Siswa CBT 46",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:54.852Z"
+      },
+      {
+        "id": "aud_1796222959673_4m6a",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "RESTORE_DATABASE",
+        "resource": "SYSTEM_BACKUP",
+        "resourceId": "cbt46_backup_2026-12-02T14-49-19-651Z_test_suite.json",
+        "details": "Memulihkan database dari \"cbt46_backup_2026-12-02T14-49-19-651Z_test_suite.json\". Backup pengaman otomatis: cbt46_backup_2026-12-02T14-49-19-663Z_pre_restore.json",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.673Z"
+      },
+      {
+        "id": "aud_1796222959638_155j",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "PUBLISH_EXAM_GRADE",
+        "resource": "EXAM_RESULTS",
+        "resourceId": "res_1796222959619_6tr0u",
+        "details": "Mempublikasikan nilai ujian siswa \"Siswa Uji RPL\" (Ujian Akhir RPL 957692) - Skor: 100",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.638Z"
+      },
+      {
+        "id": "aud_1796222959621_ap7m",
+        "userId": "usr_1796222958923_5z4vd",
+        "username": "stu_957692",
+        "action": "SUBMIT_EXAM",
+        "resource": "EXAM_ATTEMPT",
+        "resourceId": "att_1796222959601_4pkm",
+        "details": "Siswa mengumpulkan lembar jawaban ujian \"Ujian Akhir RPL 957692\". Skor: 100/100 (100%)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.621Z"
+      },
+      {
+        "id": "aud_1796222959602_8mll",
+        "userId": "usr_1796222958923_5z4vd",
+        "username": "stu_957692",
+        "action": "START_EXAM_ATTEMPT",
+        "resource": "EXAM_ATTEMPT",
+        "resourceId": "att_1796222959601_4pkm",
+        "details": "Siswa memulai pengerjaan ujian \"Ujian Akhir RPL 957692\" (Sisa waktu: 59 menit)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.602Z"
+      },
+      {
+        "id": "aud_1796222959595_01rn",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "UPDATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796222959574_fogh",
+        "details": "Memperbarui konfigurasi jadwal sesi \"Sesi RPL 957692\" (Status: active)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.595Z"
+      },
+      {
+        "id": "aud_1796222959583_orh9",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796222959582_q1xc",
+        "details": "Menjadwalkan sesi ujian: \"Sesi Khusus DKV 957692\" untuk ujian Ujian Akhir RPL 957692",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.583Z"
+      },
+      {
+        "id": "aud_1796222959579_j3y4",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796222959579_6kqy",
+        "details": "Menjadwalkan sesi ujian: \"Sesi Mendatang 957692\" untuk ujian Ujian Akhir RPL 957692",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.579Z"
+      },
+      {
+        "id": "aud_1796222959575_35t8",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_SCHEDULE",
+        "resource": "SCHEDULES",
+        "resourceId": "sch_1796222959574_fogh",
+        "details": "Menjadwalkan sesi ujian: \"Sesi RPL 957692\" untuk ujian Ujian Akhir RPL 957692",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.575Z"
+      },
+      {
+        "id": "aud_1796222959471_t0m6",
+        "userId": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "action": "CREATE_EXAM",
+        "resource": "EXAMS",
+        "resourceId": "exm_1796222959470_edhj",
+        "details": "Membuat paket ujian baru: \"Ujian Akhir RPL 957692\" (Pemrograman Web & Perangkat Bergerak)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.471Z"
+      },
+      {
+        "id": "aud_1796222959367_vmyp",
+        "userId": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796222959367_bqy7",
+        "details": "Membuat soal baru (SHORT_ANSWER) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.367Z"
+      },
+      {
+        "id": "aud_1796222959363_ff79",
+        "userId": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796222959363_vejw",
+        "details": "Membuat soal baru (TRUE_FALSE) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.363Z"
+      },
+      {
+        "id": "aud_1796222959359_0rt8",
+        "userId": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796222959359_wjhk",
+        "details": "Membuat soal baru (MULTIPLE_CHOICE) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.359Z"
+      },
+      {
+        "id": "aud_1796222959355_7w99",
+        "userId": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "action": "CREATE_QUESTION",
+        "resource": "QUESTION_BANK",
+        "resourceId": "qst_1796222959354_58yk",
+        "details": "Membuat soal baru (SINGLE_CHOICE) pada mapel Pemrograman Web & Perangkat Bergerak",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.355Z"
+      },
+      {
+        "id": "aud_1796222959323_fwi1",
+        "userId": "usr_1796222958923_5z4vd",
+        "username": "stu_957692",
+        "action": "STUDENT_DASHBOARD_LOGIN",
+        "resource": "AUTH",
+        "details": "Siswa Siswa Uji RPL (NIS: 88957692) masuk ke Dashboard Siswa CBT 46",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.323Z"
+      },
+      {
+        "id": "aud_1796222959222_a1eu",
+        "userId": "usr_1796222958822_nm2r8",
+        "username": "guru2_test_957692",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai TEACHER (Guru Uji Dua)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.222Z"
+      },
+      {
+        "id": "aud_1796222959125_uf4x",
+        "userId": "usr_1796222958721_4e36j",
+        "username": "guru_test_957692",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai TEACHER (Guru Uji Satu)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.125Z"
+      },
+      {
+        "id": "aud_1796222959025_ik9i",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796222959025_rsly3",
+        "details": "Membuat pengguna baru: stu_inact_957692 (Siswa Nonaktif) sebagai STUDENT",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.025Z"
+      },
+      {
+        "id": "aud_1796222958924_k5h0",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796222958923_5z4vd",
+        "details": "Membuat pengguna baru: stu_957692 (Siswa Uji RPL) sebagai STUDENT",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.924Z"
+      },
+      {
+        "id": "aud_1796222958822_1vsj",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796222958822_nm2r8",
+        "details": "Membuat pengguna baru: guru2_test_957692 (Guru Uji Dua) sebagai TEACHER",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.822Z"
+      },
+      {
+        "id": "aud_1796222958721_xw4q",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "CREATE_USER",
+        "resource": "USERS",
+        "resourceId": "usr_1796222958721_4e36j",
+        "details": "Membuat pengguna baru: guru_test_957692 (Guru Uji Satu) sebagai TEACHER",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.721Z"
+      },
+      {
+        "id": "aud_1796222958622_vt5g",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "LOGIN_FAILED",
+        "resource": "AUTH",
+        "details": "Password tidak cocok untuk akun: admin",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.622Z"
+      },
+      {
+        "id": "aud_1796222958525_owvc",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai ADMIN (Administrator CBT 46)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.525Z"
+      },
+      {
+        "id": "aud_1796222958426_epmn",
+        "userId": "usr_teacher_01",
+        "username": "guru.budi",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai TEACHER (Budi Santoso, S.Kom)",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.426Z"
+      },
+      {
+        "id": "aud_1796222958320_moul",
+        "userId": "usr_student_01",
+        "username": "siswa.ahmad",
+        "action": "STUDENT_DASHBOARD_LOGIN",
+        "resource": "AUTH",
+        "resourceId": "sch_demo_rpl_active",
+        "details": "Siswa Ahmad Fauzi (NIS: 54201) masuk ke Dashboard Siswa CBT 46",
+        "ipAddress": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:18.320Z"
+      },
+      {
+        "id": "aud_1796222102579_ddn6",
+        "userId": "usr_admin_01",
+        "username": "admin",
+        "action": "LOGIN_SUCCESS",
+        "resource": "AUTH",
+        "details": "Login berhasil sebagai ADMIN (Administrator CBT 46)",
+        "ipAddress": "103.78.115.244",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "createdAt": "2026-12-02T14:35:02.579Z"
+      },
+      {
+        "id": "aud_1796222094637_oasy",
+        "userId": "usr_student_01",
+        "username": "siswa.ahmad",
+        "action": "LOGOUT",
+        "resource": "AUTH",
+        "details": "Logout dari sistem",
+        "ipAddress": "103.78.115.244",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "createdAt": "2026-12-02T14:34:54.637Z"
+      },
+      {
+        "id": "aud_1796222073285_7ddn",
+        "userId": "usr_student_01",
+        "username": "siswa.ahmad",
+        "action": "STUDENT_DASHBOARD_LOGIN",
+        "resource": "AUTH",
+        "resourceId": "sch_demo_rpl_active",
+        "details": "Siswa Ahmad Fauzi (NIS: 54201) masuk ke Dashboard Siswa CBT 46",
+        "ipAddress": "103.78.115.244",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "createdAt": "2026-12-02T14:34:33.285Z"
+      }
+    ],
+    "examRecords": [],
+    "subjects": [
+      {
+        "id": "sbj_rpl_01",
+        "code": "RPL-PWPB",
+        "name": "Pemrograman Web & Perangkat Bergerak",
+        "department": "RPL"
+      },
+      {
+        "id": "sbj_rpl_02",
+        "code": "RPL-BD",
+        "name": "Basis Data & Pemodelan Relasional",
+        "department": "RPL"
+      },
+      {
+        "id": "sbj_rpl_03",
+        "code": "RPL-PBO",
+        "name": "Pemrograman Berorientasi Objek",
+        "department": "RPL"
+      },
+      {
+        "id": "sbj_dkv_01",
+        "code": "DKV-DG",
+        "name": "Desain Grafis & Multimedia Kreatif",
+        "department": "DKV"
+      },
+      {
+        "id": "sbj_mp_01",
+        "code": "MP-KP",
+        "name": "Korespondensi & Manajemen Perkantoran",
+        "department": "MP"
+      },
+      {
+        "id": "sbj_akl_01",
+        "code": "AKL-AK",
+        "name": "Akuntansi Keuangan & Perbankan",
+        "department": "AKL"
+      },
+      {
+        "id": "sbj_br_01",
+        "code": "BR-BD",
+        "name": "Bisnis Retail & Pemasaran Digital",
+        "department": "BR"
+      },
+      {
+        "id": "sbj_gen_01",
+        "code": "UMUM-IND",
+        "name": "Bahasa Indonesia Kejuruan",
+        "department": "Umum"
+      },
+      {
+        "id": "sbj_gen_02",
+        "code": "UMUM-MAT",
+        "name": "Matematika Terapan",
+        "department": "Umum"
+      }
+    ],
+    "questions": [
+      {
+        "id": "qst_rpl_001",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "HTTP & REST API",
+        "type": "single_choice",
+        "questionText": "Kode status HTTP manakah yang menandakan permintaan klien ditolak karena belum terautentikasi dengan token yang valid?",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "200 OK"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "401 Unauthorized"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "404 Not Found"
+          },
+          {
+            "id": "opt_d",
+            "label": "D",
+            "text": "500 Internal Server Error"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "easy",
+        "status": "active",
+        "authorId": "usr_teacher_01",
+        "authorName": "Budi Santoso, S.Kom",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_rpl_002",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Keamanan Web",
+        "type": "multiple_choice",
+        "questionText": "Pilih dua praktik terbaik untuk melindungi aplikasi ujian berbasis web dari serangan pencurian sesi dan injeksi skrip:",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "Menyimpan refresh token di cookie HttpOnly"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "Menampilkan kunci jawaban di state frontend"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "Melakukan validasi dan sanitasi input di server"
+          },
+          {
+            "id": "opt_d",
+            "label": "D",
+            "text": "Menonaktifkan pemeriksaan role pada endpoint API"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_teacher_01",
+        "authorName": "Budi Santoso, S.Kom",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_rpl_003",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Database Transaksional",
+        "type": "true_false",
+        "questionText": "Mode WAL (Write-Ahead Logging) pada SQLite memungkinkan operasi pembacaan berjalan bersamaan dengan penulisan transaksi.",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "Benar",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "Salah",
+            "text": "Salah"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "easy",
+        "status": "active",
+        "authorId": "usr_teacher_01",
+        "authorName": "Budi Santoso, S.Kom",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_rpl_004",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Kriptografi Password",
+        "type": "short_answer",
+        "questionText": "Sebutkan algoritma adaptive password hashing yang menyisipkan salt acak otomatis dan direkomendasikan menggantikan MD5/SHA-1 pada sistem CBT 46!",
+        "options": [],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_teacher_01",
+        "authorName": "Budi Santoso, S.Kom",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_dkv_001",
+        "subjectId": "sbj_dkv_01",
+        "subjectName": "Desain Grafis & Multimedia Kreatif",
+        "gradeLevel": "XII",
+        "major": "DKV",
+        "topic": "Model Warna",
+        "type": "single_choice",
+        "questionText": "Model warna standar yang digunakan untuk kebutuhan cetak offset dan percetakan brosur adalah...",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "RGB"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "CMYK"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "HEX"
+          },
+          {
+            "id": "opt_d",
+            "label": "D",
+            "text": "HSL"
+          }
+        ],
+        "weight": 50,
+        "difficulty": "easy",
+        "status": "active",
+        "authorId": "usr_teacher_02",
+        "authorName": "Dewi Lestari, S.Pd",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_dkv_002",
+        "subjectId": "sbj_dkv_01",
+        "subjectName": "Desain Grafis & Multimedia Kreatif",
+        "gradeLevel": "XII",
+        "major": "DKV",
+        "topic": "Tipografi",
+        "type": "true_false",
+        "questionText": "Grafik vektor tetap tajam meskipun diperbesar ke ukuran baliho tanpa mengalami pecah piksel.",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "Benar",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "Salah",
+            "text": "Salah"
+          }
+        ],
+        "weight": 50,
+        "difficulty": "easy",
+        "status": "active",
+        "authorId": "usr_teacher_02",
+        "authorName": "Dewi Lestari, S.Pd",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796222959354_58yk",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "single_choice",
+        "questionText": "Apa kepanjangan HTML?",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "HyperText Markup Language"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "High Text Machine Language"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796222958721_4e36j",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-02T14:49:19.354Z",
+        "updatedAt": "2026-12-02T14:49:19.354Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796222959359_wjhk",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "multiple_choice",
+        "questionText": "Pilih bahasa pemrograman web client-side.",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "JavaScript"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "TypeScript"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "PostgreSQL"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796222958721_4e36j",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-02T14:49:19.359Z",
+        "updatedAt": "2026-12-02T14:49:19.359Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796222959363_vejw",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "true_false",
+        "questionText": "HTTP status 200 menandakan permintaan berhasil.",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "A",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "B",
+            "text": "Salah"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796222958721_4e36j",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-02T14:49:19.362Z",
+        "updatedAt": "2026-12-02T14:49:19.362Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796222959367_bqy7",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "short_answer",
+        "questionText": "Port default HTTP adalah ...",
+        "options": [],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796222958721_4e36j",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-02T14:49:19.367Z",
+        "updatedAt": "2026-12-02T14:49:19.367Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796256656172_b2xi",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "single_choice",
+        "questionText": "Apa kepanjangan HTML?",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "HyperText Markup Language"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "High Text Machine Language"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796256655381_z1a6w",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-03T00:10:56.172Z",
+        "updatedAt": "2026-12-03T00:10:56.172Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796256656175_f3fe",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "multiple_choice",
+        "questionText": "Pilih bahasa pemrograman web client-side.",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "JavaScript"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "TypeScript"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "PostgreSQL"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796256655381_z1a6w",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-03T00:10:56.175Z",
+        "updatedAt": "2026-12-03T00:10:56.175Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796256656178_6bqa",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "true_false",
+        "questionText": "HTTP status 200 menandakan permintaan berhasil.",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "A",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "B",
+            "text": "Salah"
+          }
+        ],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796256655381_z1a6w",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-03T00:10:56.178Z",
+        "updatedAt": "2026-12-03T00:10:56.178Z",
+        "deletedAt": null
+      },
+      {
+        "id": "qst_1796256656180_vx8n",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "gradeLevel": "XII",
+        "major": "RPL",
+        "topic": "Web",
+        "type": "short_answer",
+        "questionText": "Port default HTTP adalah ...",
+        "options": [],
+        "weight": 25,
+        "difficulty": "medium",
+        "status": "active",
+        "authorId": "usr_1796256655381_z1a6w",
+        "authorName": "Guru Uji Satu",
+        "createdAt": "2026-12-03T00:10:56.180Z",
+        "updatedAt": "2026-12-03T00:10:56.180Z",
+        "deletedAt": null
+      }
+    ],
+    "answerKeys": [
+      {
+        "questionId": "qst_rpl_001",
+        "questionType": "single_choice",
+        "correctOptionIds": [
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "Status 401 Unauthorized menandakan klien belum terautentikasi dengan kredensial atau token valid.",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "updatedBy": "usr_teacher_01"
+      },
+      {
+        "questionId": "qst_rpl_002",
+        "questionType": "multiple_choice",
+        "correctOptionIds": [
+          "opt_a",
+          "opt_c"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "partial_proportional",
+        "explanation": "HttpOnly cookie mencegah pembacaan token via XSS, dan validasi server mencegah manipulasi payload.",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "updatedBy": "usr_teacher_01"
+      },
+      {
+        "questionId": "qst_rpl_003",
+        "questionType": "true_false",
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "SQLite WAL memisahkan penulisan ke file -wal sehingga pembacaan tetap berjalan bersamaan.",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "updatedBy": "usr_teacher_01"
+      },
+      {
+        "questionId": "qst_rpl_004",
+        "questionType": "short_answer",
+        "correctOptionIds": [],
+        "acceptedAnswers": [
+          "bcrypt",
+          "bcrypt hashing"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "Bcrypt menyisipkan salt acak otomatis dan memiliki cost factor yang tahan terhadap brute force.",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "updatedBy": "usr_teacher_01"
+      },
+      {
+        "questionId": "qst_dkv_001",
+        "questionType": "single_choice",
+        "correctOptionIds": [
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "CMYK (Cyan, Magenta, Yellow, Key/Black) merupakan standar warna subtraktif untuk percetakan.",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "updatedBy": "usr_teacher_02"
+      },
+      {
+        "questionId": "qst_dkv_002",
+        "questionType": "true_false",
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "Grafik vektor berbasis persamaan matematis sehingga resolusi tetap tajam pada skala apa pun.",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "updatedBy": "usr_teacher_02"
+      },
+      {
+        "questionId": "qst_1796222959354_58yk",
+        "questionType": "single_choice",
+        "correctOptionIds": [
+          "opt_a"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "updatedAt": "2026-12-02T14:49:19.354Z",
+        "updatedBy": "usr_1796222958721_4e36j"
+      },
+      {
+        "questionId": "qst_1796222959359_wjhk",
+        "questionType": "multiple_choice",
+        "correctOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "updatedAt": "2026-12-02T14:49:19.359Z",
+        "updatedBy": "usr_1796222958721_4e36j"
+      },
+      {
+        "questionId": "qst_1796222959363_vejw",
+        "questionType": "true_false",
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "updatedAt": "2026-12-02T14:49:19.362Z",
+        "updatedBy": "usr_1796222958721_4e36j"
+      },
+      {
+        "questionId": "qst_1796222959367_bqy7",
+        "questionType": "short_answer",
+        "correctOptionIds": [],
+        "acceptedAnswers": [
+          "80"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "updatedAt": "2026-12-02T14:49:19.367Z",
+        "updatedBy": "usr_1796222958721_4e36j"
+      },
+      {
+        "questionId": "qst_1796256656172_b2xi",
+        "questionType": "single_choice",
+        "correctOptionIds": [
+          "opt_a"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "updatedAt": "2026-12-03T00:10:56.172Z",
+        "updatedBy": "usr_1796256655381_z1a6w"
+      },
+      {
+        "questionId": "qst_1796256656175_f3fe",
+        "questionType": "multiple_choice",
+        "correctOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "updatedAt": "2026-12-03T00:10:56.175Z",
+        "updatedBy": "usr_1796256655381_z1a6w"
+      },
+      {
+        "questionId": "qst_1796256656178_6bqa",
+        "questionType": "true_false",
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "updatedAt": "2026-12-03T00:10:56.178Z",
+        "updatedBy": "usr_1796256655381_z1a6w"
+      },
+      {
+        "questionId": "qst_1796256656180_vx8n",
+        "questionType": "short_answer",
+        "correctOptionIds": [],
+        "acceptedAnswers": [
+          "80"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "updatedAt": "2026-12-03T00:10:56.180Z",
+        "updatedBy": "usr_1796256655381_z1a6w"
+      }
+    ],
+    "exams": [
+      {
+        "id": "exm_demo_rpl_01",
+        "title": "Simulasi Ujian Sekolah — Pemrograman Web & Perangkat Bergerak",
+        "description": "Ujian simulasi resmi jurusan RPL SMK Negeri 46 Jakarta (4 tipe soal penilaian otomatis).",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "targetGrade": "XII RPL",
+        "targetClasses": [
+          "XII RPL 1",
+          "XII RPL 2"
+        ],
+        "teacherId": "usr_teacher_01",
+        "teacherName": "Budi Santoso, S.Kom",
+        "questionIds": [
+          "qst_rpl_001",
+          "qst_rpl_002",
+          "qst_rpl_003",
+          "qst_rpl_004"
+        ],
+        "totalQuestions": 4,
+        "totalWeight": 100,
+        "durationMinutes": 90,
+        "passingScore": 75,
+        "shuffleQuestions": false,
+        "shuffleOptions": false,
+        "reviewPolicy": "after_schedule",
+        "autoPublishResults": true,
+        "examPasswordHash": "$2b$10$up1JNlM9Y3JguQQFpE/raODJVyIm3hz3lYamtqdUEWKqKkSj7elfe",
+        "status": "locked",
+        "isLocked": true,
+        "lockedAt": "2026-12-02T14:31:33.381Z",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "exm_demo_dkv_01",
+        "title": "Simulasi Ujian Sekolah — Desain Grafis & Multimedia Kreatif",
+        "description": "Ujian simulasi resmi jurusan DKV SMK Negeri 46 Jakarta.",
+        "subjectId": "sbj_dkv_01",
+        "subjectName": "Desain Grafis & Multimedia Kreatif",
+        "targetGrade": "XII DKV",
+        "targetClasses": [
+          "XII DKV 1"
+        ],
+        "teacherId": "usr_teacher_02",
+        "teacherName": "Dewi Lestari, S.Pd",
+        "questionIds": [
+          "qst_dkv_001",
+          "qst_dkv_002"
+        ],
+        "totalQuestions": 2,
+        "totalWeight": 100,
+        "durationMinutes": 60,
+        "passingScore": 75,
+        "shuffleQuestions": false,
+        "shuffleOptions": false,
+        "reviewPolicy": "after_schedule",
+        "autoPublishResults": true,
+        "examPasswordHash": "$2b$10$up1JNlM9Y3JguQQFpE/raODJVyIm3hz3lYamtqdUEWKqKkSj7elfe",
+        "status": "locked",
+        "isLocked": true,
+        "lockedAt": "2026-12-02T14:31:33.381Z",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "exm_1796222959470_edhj",
+        "title": "Ujian Akhir RPL 957692",
+        "description": "Ujian otomatis 4 tipe",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "targetGrade": "XII",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "teacherId": "usr_1796222958721_4e36j",
+        "teacherName": "Guru Uji Satu",
+        "questionIds": [
+          "qst_1796222959354_58yk",
+          "qst_1796222959359_wjhk",
+          "qst_1796222959363_vejw",
+          "qst_1796222959367_bqy7"
+        ],
+        "totalQuestions": 4,
+        "totalWeight": 100,
+        "durationMinutes": 60,
+        "passingScore": 75,
+        "shuffleQuestions": false,
+        "shuffleOptions": false,
+        "reviewPolicy": "after_exam",
+        "autoPublishResults": false,
+        "examPasswordHash": "$2b$10$BGbVTubYrnkp.N2MfrWw/OZEkWUTbq.neA/5eisztWgUIBatpQDJW",
+        "status": "ready",
+        "isLocked": true,
+        "lockedAt": "2026-12-02T14:49:19.481Z",
+        "createdAt": "2026-12-02T14:49:19.470Z",
+        "updatedAt": "2026-12-02T14:49:19.481Z",
+        "deletedAt": null
+      },
+      {
+        "id": "exm_1796256656310_mlc0",
+        "title": "Ujian Akhir RPL 653939",
+        "description": "Ujian otomatis 4 tipe",
+        "subjectId": "sbj_rpl_01",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "targetGrade": "XII",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "teacherId": "usr_1796256655381_z1a6w",
+        "teacherName": "Guru Uji Satu",
+        "questionIds": [
+          "qst_1796256656172_b2xi",
+          "qst_1796256656175_f3fe",
+          "qst_1796256656178_6bqa",
+          "qst_1796256656180_vx8n"
+        ],
+        "totalQuestions": 4,
+        "totalWeight": 100,
+        "durationMinutes": 60,
+        "passingScore": 75,
+        "shuffleQuestions": false,
+        "shuffleOptions": false,
+        "reviewPolicy": "after_exam",
+        "autoPublishResults": false,
+        "examPasswordHash": "$2b$10$NVbeCJkOJ62KHfvM2zeVEORJKYc0Mfd.XjE/d34ncz/RQCiI0Czie",
+        "status": "ready",
+        "isLocked": true,
+        "lockedAt": "2026-12-03T00:10:56.318Z",
+        "createdAt": "2026-12-03T00:10:56.310Z",
+        "updatedAt": "2026-12-03T00:10:56.318Z",
+        "deletedAt": null
+      }
+    ],
+    "examSnapshots": [
+      {
+        "id": "snp_rpl_001",
+        "examId": "exm_demo_rpl_01",
+        "questionId": "qst_rpl_001",
+        "orderIndex": 1,
+        "questionText": "Kode status HTTP manakah yang menandakan permintaan klien ditolak karena belum terautentikasi dengan token yang valid?",
+        "type": "single_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "200 OK"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "401 Unauthorized"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "404 Not Found"
+          },
+          {
+            "id": "opt_d",
+            "label": "D",
+            "text": "500 Internal Server Error"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "Status 401 Unauthorized menandakan klien belum terautentikasi dengan kredensial atau token valid.",
+        "createdAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "snp_dkv_001",
+        "examId": "exm_demo_dkv_01",
+        "questionId": "qst_dkv_001",
+        "orderIndex": 1,
+        "questionText": "Model warna standar yang digunakan untuk kebutuhan cetak offset dan percetakan brosur adalah...",
+        "type": "single_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "RGB"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "CMYK"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "HEX"
+          },
+          {
+            "id": "opt_d",
+            "label": "D",
+            "text": "HSL"
+          }
+        ],
+        "weight": 50,
+        "correctOptionIds": [
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "CMYK (Cyan, Magenta, Yellow, Key/Black) merupakan standar warna subtraktif untuk percetakan.",
+        "createdAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "snp_1796222959481_0",
+        "examId": "exm_1796222959470_edhj",
+        "questionId": "qst_1796222959354_58yk",
+        "orderIndex": 1,
+        "questionText": "Apa kepanjangan HTML?",
+        "type": "single_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "HyperText Markup Language"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "High Text Machine Language"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_a"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "createdAt": "2026-12-02T14:49:19.481Z"
+      },
+      {
+        "id": "snp_1796256656318_0",
+        "examId": "exm_1796256656310_mlc0",
+        "questionId": "qst_1796256656172_b2xi",
+        "orderIndex": 1,
+        "questionText": "Apa kepanjangan HTML?",
+        "type": "single_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "HyperText Markup Language"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "High Text Machine Language"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_a"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "createdAt": "2026-12-03T00:10:56.318Z"
+      },
+      {
+        "id": "snp_rpl_002",
+        "examId": "exm_demo_rpl_01",
+        "questionId": "qst_rpl_002",
+        "orderIndex": 2,
+        "questionText": "Pilih dua praktik terbaik untuk melindungi aplikasi ujian berbasis web dari serangan pencurian sesi dan injeksi skrip:",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "Menyimpan refresh token di cookie HttpOnly"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "Menampilkan kunci jawaban di state frontend"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "Melakukan validasi dan sanitasi input di server"
+          },
+          {
+            "id": "opt_d",
+            "label": "D",
+            "text": "Menonaktifkan pemeriksaan role pada endpoint API"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_a",
+          "opt_c"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "partial_proportional",
+        "explanation": "HttpOnly cookie mencegah pembacaan token via XSS, dan validasi server mencegah manipulasi payload.",
+        "createdAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "snp_dkv_002",
+        "examId": "exm_demo_dkv_01",
+        "questionId": "qst_dkv_002",
+        "orderIndex": 2,
+        "questionText": "Grafik vektor tetap tajam meskipun diperbesar ke ukuran baliho tanpa mengalami pecah piksel.",
+        "type": "true_false",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "Benar",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "Salah",
+            "text": "Salah"
+          }
+        ],
+        "weight": 50,
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "Grafik vektor berbasis persamaan matematis sehingga resolusi tetap tajam pada skala apa pun.",
+        "createdAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "snp_1796222959481_1",
+        "examId": "exm_1796222959470_edhj",
+        "questionId": "qst_1796222959359_wjhk",
+        "orderIndex": 2,
+        "questionText": "Pilih bahasa pemrograman web client-side.",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "JavaScript"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "TypeScript"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "PostgreSQL"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "createdAt": "2026-12-02T14:49:19.481Z"
+      },
+      {
+        "id": "snp_1796256656318_1",
+        "examId": "exm_1796256656310_mlc0",
+        "questionId": "qst_1796256656175_f3fe",
+        "orderIndex": 2,
+        "questionText": "Pilih bahasa pemrograman web client-side.",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "id": "opt_a",
+            "label": "A",
+            "text": "JavaScript"
+          },
+          {
+            "id": "opt_b",
+            "label": "B",
+            "text": "TypeScript"
+          },
+          {
+            "id": "opt_c",
+            "label": "C",
+            "text": "PostgreSQL"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "createdAt": "2026-12-03T00:10:56.318Z"
+      },
+      {
+        "id": "snp_rpl_003",
+        "examId": "exm_demo_rpl_01",
+        "questionId": "qst_rpl_003",
+        "orderIndex": 3,
+        "questionText": "Mode WAL (Write-Ahead Logging) pada SQLite memungkinkan operasi pembacaan berjalan bersamaan dengan penulisan transaksi.",
+        "type": "true_false",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "Benar",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "Salah",
+            "text": "Salah"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "SQLite WAL memisahkan penulisan ke file -wal sehingga pembacaan tetap berjalan bersamaan.",
+        "createdAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "snp_1796222959481_2",
+        "examId": "exm_1796222959470_edhj",
+        "questionId": "qst_1796222959363_vejw",
+        "orderIndex": 3,
+        "questionText": "HTTP status 200 menandakan permintaan berhasil.",
+        "type": "true_false",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "A",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "B",
+            "text": "Salah"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "createdAt": "2026-12-02T14:49:19.481Z"
+      },
+      {
+        "id": "snp_1796256656318_2",
+        "examId": "exm_1796256656310_mlc0",
+        "questionId": "qst_1796256656178_6bqa",
+        "orderIndex": 3,
+        "questionText": "HTTP status 200 menandakan permintaan berhasil.",
+        "type": "true_false",
+        "options": [
+          {
+            "id": "opt_true",
+            "label": "A",
+            "text": "Benar"
+          },
+          {
+            "id": "opt_false",
+            "label": "B",
+            "text": "Salah"
+          }
+        ],
+        "weight": 25,
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "all_or_nothing",
+        "createdAt": "2026-12-03T00:10:56.318Z"
+      },
+      {
+        "id": "snp_rpl_004",
+        "examId": "exm_demo_rpl_01",
+        "questionId": "qst_rpl_004",
+        "orderIndex": 4,
+        "questionText": "Sebutkan algoritma adaptive password hashing yang menyisipkan salt acak otomatis dan direkomendasikan menggantikan MD5/SHA-1 pada sistem CBT 46!",
+        "type": "short_answer",
+        "options": [],
+        "weight": 25,
+        "correctOptionIds": [],
+        "acceptedAnswers": [
+          "bcrypt",
+          "bcrypt hashing"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "explanation": "Bcrypt menyisipkan salt acak otomatis dan memiliki cost factor yang tahan terhadap brute force.",
+        "createdAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "snp_1796222959481_3",
+        "examId": "exm_1796222959470_edhj",
+        "questionId": "qst_1796222959367_bqy7",
+        "orderIndex": 4,
+        "questionText": "Port default HTTP adalah ...",
+        "type": "short_answer",
+        "options": [],
+        "weight": 25,
+        "correctOptionIds": [],
+        "acceptedAnswers": [
+          "80"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "createdAt": "2026-12-02T14:49:19.481Z"
+      },
+      {
+        "id": "snp_1796256656318_3",
+        "examId": "exm_1796256656310_mlc0",
+        "questionId": "qst_1796256656180_vx8n",
+        "orderIndex": 4,
+        "questionText": "Port default HTTP adalah ...",
+        "type": "short_answer",
+        "options": [],
+        "weight": 25,
+        "correctOptionIds": [],
+        "acceptedAnswers": [
+          "80"
+        ],
+        "caseSensitive": false,
+        "scoringMethod": "exact",
+        "createdAt": "2026-12-03T00:10:56.318Z"
+      }
+    ],
+    "schedules": [
+      {
+        "id": "sch_demo_rpl_active",
+        "examId": "exm_demo_rpl_01",
+        "examTitle": "Simulasi Ujian Sekolah — Pemrograman Web & Perangkat Bergerak",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi 1 — Lab RPL",
+        "targetClasses": [
+          "XII RPL 1",
+          "XII RPL 2"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-02T13:31:33.381Z",
+        "endTime": "2026-12-02T20:31:33.381Z",
+        "durationMinutes": 90,
+        "token": "SMK46A",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$up1JNlM9Y3JguQQFpE/raODJVyIm3hz3lYamtqdUEWKqKkSj7elfe",
+        "proctorId": "usr_teacher_01",
+        "proctorName": "Budi Santoso, S.Kom",
+        "status": "active",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_demo_rpl_unopened",
+        "examId": "exm_demo_rpl_01",
+        "examTitle": "Simulasi Ujian Sekolah — Pemrograman Web & Perangkat Bergerak",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi 2 — Menunggu Aktivasi Pengawas",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-02T14:01:33.381Z",
+        "endTime": "2026-12-02T18:31:33.381Z",
+        "durationMinutes": 90,
+        "token": "SMK46B",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$up1JNlM9Y3JguQQFpE/raODJVyIm3hz3lYamtqdUEWKqKkSj7elfe",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "scheduled",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_demo_rpl_upcoming",
+        "examId": "exm_demo_rpl_01",
+        "examTitle": "Simulasi Ujian Sekolah — Pemrograman Web & Perangkat Bergerak",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi Susulan — Besok",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-03T14:31:33.381Z",
+        "endTime": "2026-12-03T17:31:33.381Z",
+        "durationMinutes": 90,
+        "token": "SMK46C",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$up1JNlM9Y3JguQQFpE/raODJVyIm3hz3lYamtqdUEWKqKkSj7elfe",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "scheduled",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_demo_dkv_active",
+        "examId": "exm_demo_dkv_01",
+        "examTitle": "Simulasi Ujian Sekolah — Desain Grafis & Multimedia Kreatif",
+        "subjectName": "Desain Grafis & Multimedia Kreatif",
+        "sessionName": "Sesi 1 — Lab DKV",
+        "targetClasses": [
+          "XII DKV 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-02T13:31:33.381Z",
+        "endTime": "2026-12-02T20:31:33.381Z",
+        "durationMinutes": 60,
+        "token": "SMK46D",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$up1JNlM9Y3JguQQFpE/raODJVyIm3hz3lYamtqdUEWKqKkSj7elfe",
+        "proctorId": "usr_teacher_02",
+        "proctorName": "Dewi Lestari, S.Pd",
+        "status": "active",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_1796222959574_fogh",
+        "examId": "exm_1796222959470_edhj",
+        "examTitle": "Ujian Akhir RPL 957692",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi RPL 957692",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-02T14:48:19.472Z",
+        "endTime": "2026-12-02T15:49:19.472Z",
+        "durationMinutes": 60,
+        "token": "8Q7M7S",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$BA.x/k20M2/yWVgHIMkb5.znBWchtIbiA..YGPJul5UZw.hM00CwO",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "active",
+        "createdAt": "2026-12-02T14:49:19.574Z",
+        "updatedAt": "2026-12-02T14:49:19.595Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_1796222959579_6kqy",
+        "examId": "exm_1796222959470_edhj",
+        "examTitle": "Ujian Akhir RPL 957692",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi Mendatang 957692",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-02T15:49:19.472Z",
+        "endTime": "2026-12-02T16:49:19.472Z",
+        "durationMinutes": 60,
+        "token": "4W2MLA",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$BGbVTubYrnkp.N2MfrWw/OZEkWUTbq.neA/5eisztWgUIBatpQDJW",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "scheduled",
+        "createdAt": "2026-12-02T14:49:19.579Z",
+        "updatedAt": "2026-12-02T14:49:19.579Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_1796222959582_q1xc",
+        "examId": "exm_1796222959470_edhj",
+        "examTitle": "Ujian Akhir RPL 957692",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi Khusus DKV 957692",
+        "targetClasses": [
+          "XII DKV 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-02T14:48:19.472Z",
+        "endTime": "2026-12-02T15:49:19.472Z",
+        "durationMinutes": 60,
+        "token": "33M6L1",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$BGbVTubYrnkp.N2MfrWw/OZEkWUTbq.neA/5eisztWgUIBatpQDJW",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "active",
+        "createdAt": "2026-12-02T14:49:19.582Z",
+        "updatedAt": "2026-12-02T14:49:19.582Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_1796256656444_o3dk",
+        "examId": "exm_1796256656310_mlc0",
+        "examTitle": "Ujian Akhir RPL 653939",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi RPL 653939",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-03T00:09:56.313Z",
+        "endTime": "2026-12-03T01:10:56.313Z",
+        "durationMinutes": 60,
+        "token": "PV51LX",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$jp3cdnNsiWnP1u4xkM0Yfe515YCC7PmGThuJK1DbjGGal/p6Co1bK",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "active",
+        "createdAt": "2026-12-03T00:10:56.444Z",
+        "updatedAt": "2026-12-03T00:10:56.462Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_1796256656449_g93i",
+        "examId": "exm_1796256656310_mlc0",
+        "examTitle": "Ujian Akhir RPL 653939",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi Mendatang 653939",
+        "targetClasses": [
+          "XII RPL 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-03T01:10:56.313Z",
+        "endTime": "2026-12-03T02:10:56.313Z",
+        "durationMinutes": 60,
+        "token": "153MXN",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$NVbeCJkOJ62KHfvM2zeVEORJKYc0Mfd.XjE/d34ncz/RQCiI0Czie",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "scheduled",
+        "createdAt": "2026-12-03T00:10:56.449Z",
+        "updatedAt": "2026-12-03T00:10:56.449Z",
+        "deletedAt": null
+      },
+      {
+        "id": "sch_1796256656452_wbkv",
+        "examId": "exm_1796256656310_mlc0",
+        "examTitle": "Ujian Akhir RPL 653939",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "sessionName": "Sesi Khusus DKV 653939",
+        "targetClasses": [
+          "XII DKV 1"
+        ],
+        "assignedStudentIds": [],
+        "startTime": "2026-12-03T00:09:56.313Z",
+        "endTime": "2026-12-03T01:10:56.313Z",
+        "durationMinutes": 60,
+        "token": "E9BH86",
+        "requireToken": false,
+        "examPasswordHash": "$2b$10$NVbeCJkOJ62KHfvM2zeVEORJKYc0Mfd.XjE/d34ncz/RQCiI0Czie",
+        "proctorId": "usr_admin_01",
+        "proctorName": "Administrator CBT 46",
+        "status": "active",
+        "createdAt": "2026-12-03T00:10:56.452Z",
+        "updatedAt": "2026-12-03T00:10:56.452Z",
+        "deletedAt": null
+      }
+    ],
+    "attempts": [
+      {
+        "id": "att_1796222959601_4pkm",
+        "scheduleId": "sch_1796222959574_fogh",
+        "examId": "exm_1796222959470_edhj",
+        "examTitle": "Ujian Akhir RPL 957692",
+        "studentId": "usr_1796222958923_5z4vd",
+        "studentName": "Siswa Uji RPL",
+        "studentSchoolId": "88957692",
+        "studentClass": "XII RPL 1",
+        "startedAt": "2026-12-02T14:49:19.601Z",
+        "expiresAt": "2026-12-02T15:49:19.472Z",
+        "submittedAt": "2026-12-02T14:49:19.619Z",
+        "status": "submitted",
+        "answers": {
+          "qst_1796222959354_58yk": {
+            "questionId": "qst_1796222959354_58yk",
+            "selectedOptionIds": [
+              "opt_a"
+            ],
+            "essayAnswer": "",
+            "isDoubtful": false,
+            "savedAt": "2026-12-02T14:49:19.606Z",
+            "clientUpdatedAt": "2026-12-02T14:49:24.603Z"
+          },
+          "qst_1796222959359_wjhk": {
+            "questionId": "qst_1796222959359_wjhk",
+            "selectedOptionIds": [
+              "opt_a",
+              "opt_b"
+            ],
+            "essayAnswer": "",
+            "isDoubtful": false,
+            "savedAt": "2026-12-02T14:49:19.609Z",
+            "clientUpdatedAt": "2026-12-02T14:49:24.607Z"
+          },
+          "qst_1796222959363_vejw": {
+            "questionId": "qst_1796222959363_vejw",
+            "selectedOptionIds": [
+              "opt_true"
+            ],
+            "essayAnswer": "",
+            "isDoubtful": false,
+            "savedAt": "2026-12-02T14:49:19.612Z",
+            "clientUpdatedAt": "2026-12-02T14:49:24.611Z"
+          },
+          "qst_1796222959367_bqy7": {
+            "questionId": "qst_1796222959367_bqy7",
+            "selectedOptionIds": [],
+            "essayAnswer": "80",
+            "isDoubtful": false,
+            "savedAt": "2026-12-02T14:49:19.616Z",
+            "clientUpdatedAt": "2026-12-02T14:49:24.614Z"
+          }
+        },
+        "questionOrder": [
+          "qst_1796222959354_58yk",
+          "qst_1796222959359_wjhk",
+          "qst_1796222959363_vejw",
+          "qst_1796222959367_bqy7"
+        ],
+        "optionOrders": {},
+        "violationsCount": 0,
+        "totalScore": 100,
+        "maxScore": 100,
+        "percentage": 100,
+        "isPassed": true,
+        "clientIp": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-02T14:49:19.601Z",
+        "updatedAt": "2026-12-02T14:49:19.619Z"
+      },
+      {
+        "id": "att_1796256656466_doih",
+        "scheduleId": "sch_1796256656444_o3dk",
+        "examId": "exm_1796256656310_mlc0",
+        "examTitle": "Ujian Akhir RPL 653939",
+        "studentId": "usr_1796256655638_fflmd",
+        "studentName": "Siswa Uji RPL",
+        "studentSchoolId": "88653939",
+        "studentClass": "XII RPL 1",
+        "startedAt": "2026-12-03T00:10:56.466Z",
+        "expiresAt": "2026-12-03T01:10:56.313Z",
+        "submittedAt": "2026-12-03T00:10:56.480Z",
+        "status": "submitted",
+        "answers": {
+          "qst_1796256656172_b2xi": {
+            "questionId": "qst_1796256656172_b2xi",
+            "selectedOptionIds": [
+              "opt_a"
+            ],
+            "essayAnswer": "",
+            "isDoubtful": false,
+            "savedAt": "2026-12-03T00:10:56.470Z",
+            "clientUpdatedAt": "2026-12-03T00:11:01.468Z"
+          },
+          "qst_1796256656175_f3fe": {
+            "questionId": "qst_1796256656175_f3fe",
+            "selectedOptionIds": [
+              "opt_a",
+              "opt_b"
+            ],
+            "essayAnswer": "",
+            "isDoubtful": false,
+            "savedAt": "2026-12-03T00:10:56.472Z",
+            "clientUpdatedAt": "2026-12-03T00:11:01.471Z"
+          },
+          "qst_1796256656178_6bqa": {
+            "questionId": "qst_1796256656178_6bqa",
+            "selectedOptionIds": [
+              "opt_true"
+            ],
+            "essayAnswer": "",
+            "isDoubtful": false,
+            "savedAt": "2026-12-03T00:10:56.475Z",
+            "clientUpdatedAt": "2026-12-03T00:11:01.473Z"
+          },
+          "qst_1796256656180_vx8n": {
+            "questionId": "qst_1796256656180_vx8n",
+            "selectedOptionIds": [],
+            "essayAnswer": "80",
+            "isDoubtful": false,
+            "savedAt": "2026-12-03T00:10:56.477Z",
+            "clientUpdatedAt": "2026-12-03T00:11:01.476Z"
+          }
+        },
+        "questionOrder": [
+          "qst_1796256656172_b2xi",
+          "qst_1796256656175_f3fe",
+          "qst_1796256656178_6bqa",
+          "qst_1796256656180_vx8n"
+        ],
+        "optionOrders": {},
+        "violationsCount": 0,
+        "totalScore": 100,
+        "maxScore": 100,
+        "percentage": 100,
+        "isPassed": true,
+        "clientIp": "127.0.0.1",
+        "userAgent": "node",
+        "createdAt": "2026-12-03T00:10:56.466Z",
+        "updatedAt": "2026-12-03T00:10:56.480Z"
+      }
+    ],
+    "results": [
+      {
+        "id": "res_1796222959619_6tr0u",
+        "attemptId": "att_1796222959601_4pkm",
+        "scheduleId": "sch_1796222959574_fogh",
+        "examId": "exm_1796222959470_edhj",
+        "studentId": "usr_1796222958923_5z4vd",
+        "studentName": "Siswa Uji RPL",
+        "studentSchoolId": "88957692",
+        "studentClass": "XII RPL 1",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "examTitle": "Ujian Akhir RPL 957692",
+        "sessionName": "Sesi RPL 957692",
+        "startedAt": "2026-12-02T14:49:19.601Z",
+        "submittedAt": "2026-12-02T14:49:19.619Z",
+        "totalPointsEarned": 100,
+        "totalPointsMax": 100,
+        "finalScore": 100,
+        "percentage": 100,
+        "isPassed": true,
+        "passingScore": 75,
+        "gradingStatus": "published",
+        "isPublished": true,
+        "publishedAt": "2026-12-02T14:49:19.638Z",
+        "publishedBy": "usr_admin_01",
+        "hasEssay": false,
+        "unreviewedEssayCount": 0,
+        "correctCount": 4,
+        "wrongCount": 0,
+        "emptyCount": 0,
+        "createdAt": "2026-12-02T14:49:19.619Z",
+        "updatedAt": "2026-12-02T14:49:19.638Z"
+      },
+      {
+        "id": "res_1796256656480_no1xs",
+        "attemptId": "att_1796256656466_doih",
+        "scheduleId": "sch_1796256656444_o3dk",
+        "examId": "exm_1796256656310_mlc0",
+        "studentId": "usr_1796256655638_fflmd",
+        "studentName": "Siswa Uji RPL",
+        "studentSchoolId": "88653939",
+        "studentClass": "XII RPL 1",
+        "subjectName": "Pemrograman Web & Perangkat Bergerak",
+        "examTitle": "Ujian Akhir RPL 653939",
+        "sessionName": "Sesi RPL 653939",
+        "startedAt": "2026-12-03T00:10:56.466Z",
+        "submittedAt": "2026-12-03T00:10:56.480Z",
+        "totalPointsEarned": 100,
+        "totalPointsMax": 100,
+        "finalScore": 100,
+        "percentage": 100,
+        "isPassed": true,
+        "passingScore": 75,
+        "gradingStatus": "published",
+        "isPublished": true,
+        "publishedAt": "2026-12-03T00:10:56.493Z",
+        "publishedBy": "usr_admin_01",
+        "hasEssay": false,
+        "unreviewedEssayCount": 0,
+        "correctCount": 4,
+        "wrongCount": 0,
+        "emptyCount": 0,
+        "createdAt": "2026-12-03T00:10:56.480Z",
+        "updatedAt": "2026-12-03T00:10:56.493Z"
+      }
+    ],
+    "questionScores": [
+      {
+        "id": "qs_1796222959620_n3ud2",
+        "examResultId": "res_1796222959619_6tr0u",
+        "attemptId": "att_1796222959601_4pkm",
+        "questionId": "qst_1796222959354_58yk",
+        "questionNumber": 1,
+        "questionText": "Apa kepanjangan HTML?",
+        "questionType": "single_choice",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [
+          "opt_a"
+        ],
+        "essayAnswer": "",
+        "correctOptionIds": [
+          "opt_a"
+        ],
+        "scoringMethod": "all_or_nothing",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796256656481_7zd9u",
+        "examResultId": "res_1796256656480_no1xs",
+        "attemptId": "att_1796256656466_doih",
+        "questionId": "qst_1796256656172_b2xi",
+        "questionNumber": 1,
+        "questionText": "Apa kepanjangan HTML?",
+        "questionType": "single_choice",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [
+          "opt_a"
+        ],
+        "essayAnswer": "",
+        "correctOptionIds": [
+          "opt_a"
+        ],
+        "scoringMethod": "all_or_nothing",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796222959620_lcf60",
+        "examResultId": "res_1796222959619_6tr0u",
+        "attemptId": "att_1796222959601_4pkm",
+        "questionId": "qst_1796222959359_wjhk",
+        "questionNumber": 2,
+        "questionText": "Pilih bahasa pemrograman web client-side.",
+        "questionType": "multiple_choice",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "essayAnswer": "",
+        "correctOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "scoringMethod": "all_or_nothing",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796256656481_lnjph",
+        "examResultId": "res_1796256656480_no1xs",
+        "attemptId": "att_1796256656466_doih",
+        "questionId": "qst_1796256656175_f3fe",
+        "questionNumber": 2,
+        "questionText": "Pilih bahasa pemrograman web client-side.",
+        "questionType": "multiple_choice",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "essayAnswer": "",
+        "correctOptionIds": [
+          "opt_a",
+          "opt_b"
+        ],
+        "scoringMethod": "all_or_nothing",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796222959620_wlb7t",
+        "examResultId": "res_1796222959619_6tr0u",
+        "attemptId": "att_1796222959601_4pkm",
+        "questionId": "qst_1796222959363_vejw",
+        "questionNumber": 3,
+        "questionText": "HTTP status 200 menandakan permintaan berhasil.",
+        "questionType": "true_false",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [
+          "opt_true"
+        ],
+        "essayAnswer": "",
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "scoringMethod": "all_or_nothing",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796256656481_eun49",
+        "examResultId": "res_1796256656480_no1xs",
+        "attemptId": "att_1796256656466_doih",
+        "questionId": "qst_1796256656178_6bqa",
+        "questionNumber": 3,
+        "questionText": "HTTP status 200 menandakan permintaan berhasil.",
+        "questionType": "true_false",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [
+          "opt_true"
+        ],
+        "essayAnswer": "",
+        "correctOptionIds": [
+          "opt_true"
+        ],
+        "scoringMethod": "all_or_nothing",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796222959620_o2b9h",
+        "examResultId": "res_1796222959619_6tr0u",
+        "attemptId": "att_1796222959601_4pkm",
+        "questionId": "qst_1796222959367_bqy7",
+        "questionNumber": 4,
+        "questionText": "Port default HTTP adalah ...",
+        "questionType": "short_answer",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [],
+        "essayAnswer": "80",
+        "correctOptionIds": [],
+        "scoringMethod": "exact",
+        "isManuallyGraded": false
+      },
+      {
+        "id": "qs_1796256656481_t5jee",
+        "examResultId": "res_1796256656480_no1xs",
+        "attemptId": "att_1796256656466_doih",
+        "questionId": "qst_1796256656180_vx8n",
+        "questionNumber": 4,
+        "questionText": "Port default HTTP adalah ...",
+        "questionType": "short_answer",
+        "weight": 25,
+        "pointsEarned": 25,
+        "isCorrect": true,
+        "selectedOptionIds": [],
+        "essayAnswer": "80",
+        "correctOptionIds": [],
+        "scoringMethod": "exact",
+        "isManuallyGraded": false
+      }
+    ],
+    "essayGrades": [],
+    "gradePublications": [
+      {
+        "id": "pub_1796222959638_pbh3z",
+        "examId": "exm_1796222959470_edhj",
+        "scheduleId": "sch_1796222959574_fogh",
+        "examResultId": "res_1796222959619_6tr0u",
+        "publishedBy": "usr_admin_01",
+        "publishedByName": "Administrator CBT 46",
+        "publishedRole": "admin",
+        "publishedAt": "2026-12-02T14:49:19.638Z",
+        "status": "published",
+        "notes": "Terbit resmi"
+      },
+      {
+        "id": "pub_1796256656493_yela8",
+        "examId": "exm_1796256656310_mlc0",
+        "scheduleId": "sch_1796256656444_o3dk",
+        "examResultId": "res_1796256656480_no1xs",
+        "publishedBy": "usr_admin_01",
+        "publishedByName": "Administrator CBT 46",
+        "publishedRole": "admin",
+        "publishedAt": "2026-12-03T00:10:56.493Z",
+        "status": "published",
+        "notes": "Terbit resmi"
+      }
+    ],
+    "gradeChangeLogs": [],
+    "systemSettings": {
+      "id": "global",
+      "schoolName": "SMK Negeri 46 Jakarta",
+      "npsn": "20103786",
+      "city": "Kota Jakarta Timur",
+      "academicYear": "2025/2026",
+      "semester": "Genap",
+      "defaultPassingScore": 75,
+      "maxTabSwitchViolations": 5,
+      "allowStudentScorePreview": false,
+      "updatedBy": "system",
+      "updatedAt": "2026-12-02T14:31:33.372Z"
+    },
+    "announcements": [
+      {
+        "id": "ann_smkn46_01",
+        "title": "Tata Tertib Pelaksanaan Ujian Sekolah CBT 46",
+        "content": "Peserta wajib memeriksa kesesuaian identitas serta jadwal ujian sebelum menekan tombol Mulai Ujian. Dilarang membuka tab lain atau aplikasi catatan selama ujian berlangsung.",
+        "category": "instruksi",
+        "targetAudience": "all",
+        "isActive": true,
+        "createdBy": "usr_admin_01",
+        "createdByName": "Administrator CBT 46",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z"
+      },
+      {
+        "id": "ann_smkn46_02",
+        "title": "Informasi Penilaian Otomatis & Publikasi Nilai",
+        "content": "Seluruh soal (Pilihan Ganda, PG Kompleks, Benar/Salah, dan Isian Singkat) dinilai otomatis oleh server CBT 46. Hasil resmi dapat dilihat siswa setelah dipublikasikan oleh Administrator sekolah.",
+        "category": "pengumuman",
+        "targetAudience": "student",
+        "isActive": true,
+        "createdBy": "usr_admin_01",
+        "createdByName": "Administrator CBT 46",
+        "createdAt": "2026-12-02T14:31:33.381Z",
+        "updatedAt": "2026-12-02T14:31:33.381Z"
+      }
+    ]
+  }
+}

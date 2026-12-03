@@ -46,7 +46,9 @@ import {
 import { SqliteStore, FullDatabaseState } from './sqliteStore.ts';
 import { SupabaseStore, isSupabaseConfigured } from './supabaseStore.ts';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = process.env.VERCEL
+  ? path.join('/tmp', 'cbt46-data')
+  : path.resolve(process.cwd(), 'data');
 
 type DatabaseSchema = FullDatabaseState;
 type PersistenceStore = SqliteStore | SupabaseStore;
@@ -70,6 +72,8 @@ export class Database {
   private store: PersistenceStore;
   private supabaseStore: SupabaseStore | null = null;
   private readyPromise: Promise<void> | null = null;
+  private lastSupabaseSyncAt = 0;
+  private refreshingPromise: Promise<void> | null = null;
   private data: DatabaseSchema = {
     users: [],
     classes: [],
@@ -119,7 +123,26 @@ export class Database {
         throw err;
       });
     }
-    return this.readyPromise;
+    await this.readyPromise;
+
+    // On Vercel serverless, refresh warm-instance cache periodically so multiple lambda instances stay consistent
+    if (process.env.VERCEL && Date.now() - this.lastSupabaseSyncAt > 1500) {
+      if (!this.refreshingPromise) {
+        this.refreshingPromise = (async () => {
+          try {
+            await this.supabaseStore!.flush();
+            const fresh = await this.supabaseStore!.loadAllAsync();
+            if (fresh && fresh.users && fresh.users.length > 0) {
+              this.data = fresh;
+            }
+            this.lastSupabaseSyncAt = Date.now();
+          } finally {
+            this.refreshingPromise = null;
+          }
+        })();
+      }
+      await this.refreshingPromise;
+    }
   }
 
   public async flush(): Promise<void> {
@@ -182,6 +205,7 @@ export class Database {
     }
     this.normalizeAndSeedData(() => {});
     await this.supabaseStore.syncAllAsync(this.data, false);
+    this.lastSupabaseSyncAt = Date.now();
   }
 
   private ensureSeedDemoData() {
