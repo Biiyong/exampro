@@ -205,7 +205,7 @@ export const ExamTakingPage: React.FC<ExamTakingPageProps> = ({
     onShowToast('Waktu pengerjaan telah habis. Jawaban otomatis dikumpulkan.', 'info');
     try {
       await flushPendingQueue();
-      const res = await examRunnerApi.submitExam(attempt.id);
+      const res = await examRunnerApi.submitExam(attempt.id, attempt.answers);
       if (res.success) {
         localStorage.removeItem(storageKey);
         setSubmitResult({
@@ -362,7 +362,7 @@ export const ExamTakingPage: React.FC<ExamTakingPageProps> = ({
     setIsSubmitting(true);
     try {
       await flushPendingQueue();
-      const res = await examRunnerApi.submitExam(attempt.id);
+      const res = await examRunnerApi.submitExam(attempt.id, attempt.answers);
       if (res.success) {
         localStorage.removeItem(storageKey);
         setConfirmModalOpen(false);

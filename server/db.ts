@@ -114,7 +114,7 @@ export class Database {
     return Database.instance;
   }
 
-  public async ensureReady(): Promise<void> {
+  public async ensureReady(forceRefresh = false): Promise<void> {
     if (!this.supabaseStore) return;
     if (!this.readyPromise) {
       this.readyPromise = this.initSupabaseAsync().catch((err) => {
@@ -125,12 +125,13 @@ export class Database {
     }
     await this.readyPromise;
 
-    // On Vercel serverless, refresh warm-instance cache periodically so multiple lambda instances stay consistent
-    if (process.env.VERCEL && Date.now() - this.lastSupabaseSyncAt > 1500) {
+    // On Vercel serverless, refresh warm-instance cache frequently so multiple lambda instances stay consistent
+    const staleThresholdMs = forceRefresh ? 0 : 250;
+    if ((process.env.VERCEL || forceRefresh) && Date.now() - this.lastSupabaseSyncAt >= staleThresholdMs) {
       if (!this.refreshingPromise) {
         this.refreshingPromise = (async () => {
           try {
-            await this.supabaseStore!.flush();
+            await this.supabaseStore!.flush().catch(() => {});
             const fresh = await this.supabaseStore!.loadAllAsync();
             if (fresh && fresh.users && fresh.users.length > 0) {
               this.data = fresh;
@@ -143,6 +144,10 @@ export class Database {
       }
       await this.refreshingPromise;
     }
+  }
+
+  public async forceRefreshFromSupabase(): Promise<void> {
+    await this.ensureReady(true);
   }
 
   public async flush(): Promise<void> {
@@ -3785,12 +3790,12 @@ export class Database {
     }
     existingRecord.savedAt = nowISO;
 
-    // O(1) ACID SQLite write — only touches the single student_answers row + attempt updated_at
+    // O(1) ACID write — upsert attempt first to satisfy student_answers foreign key in PostgreSQL
     this.store.transaction(() => {
       attempt.answers[answerData.questionId] = existingRecord;
       attempt.updatedAt = nowISO;
-      this.store.upsertStudentAnswer(attempt.id, existingRecord);
       this.store.upsertAttempt(attempt, false);
+      this.store.upsertStudentAnswer(attempt.id, existingRecord);
     });
 
     const answeredCount = Object.values(attempt.answers).filter(
@@ -3808,7 +3813,8 @@ export class Database {
   public submitStudentExam(
     attemptId: string,
     actorId: string,
-    isAutomatic = false
+    isAutomatic = false,
+    fallbackAnswers?: Record<string, StudentAnswerRecord>
   ): {
     attempt: StudentExamAttempt;
     result: ExamResultRecord;
@@ -3839,6 +3845,33 @@ export class Database {
 
     const now = new Date().toISOString();
     const targetStatus: 'submitted' | 'timed_out' = isAutomatic ? 'timed_out' : 'submitted';
+
+    // Merge any unsynced client answers submitted alongside final submit while still in_progress
+    if (attempt.status === 'in_progress' && fallbackAnswers && typeof fallbackAnswers === 'object') {
+      for (const [qid, incoming] of Object.entries(fallbackAnswers)) {
+        if (!incoming || typeof incoming !== 'object') continue;
+        if (!attempt.questionOrder.includes(qid)) continue;
+        const prev = attempt.answers[qid];
+        const prevTs = prev?.clientUpdatedAt ? new Date(prev.clientUpdatedAt).getTime() : 0;
+        const incTs = incoming.clientUpdatedAt
+          ? new Date(incoming.clientUpdatedAt).getTime()
+          : incoming.savedAt
+          ? new Date(incoming.savedAt).getTime()
+          : Date.now();
+        if (!prev || (!isNaN(incTs) && incTs >= prevTs)) {
+          const merged: StudentAnswerRecord = {
+            questionId: qid,
+            selectedOptionIds: Array.isArray(incoming.selectedOptionIds) ? incoming.selectedOptionIds : [],
+            essayAnswer: typeof incoming.essayAnswer === 'string' ? incoming.essayAnswer : '',
+            isDoubtful: Boolean(incoming.isDoubtful),
+            savedAt: incoming.savedAt || now,
+            clientUpdatedAt: incoming.clientUpdatedAt || incoming.savedAt || now,
+          };
+          attempt.answers[qid] = merged;
+          this.store.upsertStudentAnswer(attempt.id, merged);
+        }
+      }
+    }
 
     let finalResult: ExamResultRecord | undefined;
 

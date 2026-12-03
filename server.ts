@@ -15,9 +15,57 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const isProd = process.env.NODE_ENV === 'production';
 
-const JWT_SECRET = process.env.JWT_SECRET || crypto.randomBytes(32).toString('hex');
-const JWT_REFRESH_SECRET = process.env.JWT_REFRESH_SECRET || crypto.randomBytes(32).toString('hex');
-const ACCESS_TOKEN_EXPIRY = '15m';
+function resolveStableJwtSecrets(): { accessSecret: string; refreshSecret: string } {
+  const envAccess = process.env.JWT_SECRET?.trim();
+  const envRefresh = process.env.JWT_REFRESH_SECRET?.trim();
+  if (envAccess && envRefresh) {
+    return { accessSecret: envAccess, refreshSecret: envRefresh };
+  }
+
+  const seed =
+    envAccess ||
+    envRefresh ||
+    process.env.SUPABASE_SERVICE_ROLE_KEY?.trim() ||
+    process.env.DATABASE_URL?.trim();
+
+  if (seed) {
+    return {
+      accessSecret:
+        envAccess ||
+        crypto.createHash('sha256').update(`cbt46:jwt:access:${seed}`).digest('hex'),
+      refreshSecret:
+        envRefresh ||
+        crypto.createHash('sha256').update(`cbt46:jwt:refresh:${seed}`).digest('hex'),
+    };
+  }
+
+  const secretFile = process.env.VERCEL
+    ? path.join('/tmp', 'cbt46-jwt-secrets.json')
+    : path.resolve(process.cwd(), 'data', '.jwt-secrets.json');
+  try {
+    if (fs.existsSync(secretFile)) {
+      const parsed = JSON.parse(fs.readFileSync(secretFile, 'utf-8'));
+      if (parsed?.accessSecret && parsed?.refreshSecret) {
+        return { accessSecret: parsed.accessSecret, refreshSecret: parsed.refreshSecret };
+      }
+    }
+    const generated = {
+      accessSecret: crypto.randomBytes(32).toString('hex'),
+      refreshSecret: crypto.randomBytes(32).toString('hex'),
+    };
+    fs.mkdirSync(path.dirname(secretFile), { recursive: true });
+    fs.writeFileSync(secretFile, JSON.stringify(generated), 'utf-8');
+    return generated;
+  } catch {
+    return {
+      accessSecret: crypto.randomBytes(32).toString('hex'),
+      refreshSecret: crypto.randomBytes(32).toString('hex'),
+    };
+  }
+}
+
+const { accessSecret: JWT_SECRET, refreshSecret: JWT_REFRESH_SECRET } = resolveStableJwtSecrets();
+const ACCESS_TOKEN_EXPIRY = (process.env.JWT_ACCESS_EXPIRES_IN?.trim() || '12h') as jwt.SignOptions['expiresIn'];
 const REFRESH_TOKEN_EXPIRY_DAYS = 7;
 
 app.use(express.json({ limit: '5mb' }));
@@ -208,8 +256,17 @@ app.use('/api', async (req: Request, res: Response, next: NextFunction) => {
         if (flushed) return origJson(body);
         flushed = true;
         db.flush()
-          .catch((err) => console.error('[Vercel] Flush error:', err))
-          .finally(() => origJson(body));
+          .then(() => origJson(body))
+          .catch((err) => {
+            console.error('[Vercel] Flush error:', err);
+            if (res.statusCode >= 400) {
+              return origJson(body);
+            }
+            return res.status(500).json({
+              success: false,
+              message: 'Gagal menyimpan perubahan ke database Supabase. Silakan coba lagi.',
+            });
+          });
         return res;
       }) as any;
     }
@@ -519,7 +576,11 @@ app.post('/api/auth/refresh', async (req: Request, res: Response) => {
   }
 
   try {
-    const record = db.findRefreshToken(refreshToken);
+    let record = db.findRefreshToken(refreshToken);
+    if (!record && db.isUsingSupabase()) {
+      await db.forceRefreshFromSupabase();
+      record = db.findRefreshToken(refreshToken);
+    }
     if (!record || record.revoked) {
       return res.status(401).json({ success: false, message: 'Refresh token telah dicabut atau tidak valid' });
     }
@@ -543,9 +604,12 @@ app.post('/api/auth/refresh', async (req: Request, res: Response) => {
       role: user.role,
     });
 
+    setRefreshCookie(res, refreshToken);
+
     return res.json({
       success: true,
       accessToken: newAccessToken,
+      refreshToken,
       user: db.sanitizeUser(user),
     });
   } catch (err) {
@@ -2124,13 +2188,16 @@ app.get('/api/schedules/:id/proctoring', authenticateToken, requireRole('admin',
 });
 
 // 42. POST /api/schedules/:id/start (Student: start or resume exam)
-app.post('/api/schedules/:id/start', authenticateToken, requireRole('student'), (req: AuthenticatedRequest, res: Response) => {
+app.post('/api/schedules/:id/start', authenticateToken, requireRole('student'), async (req: AuthenticatedRequest, res: Response) => {
   const { id } = req.params;
   const { token } = req.body;
   const clientIp = getClientIp(req);
   const userAgent = req.headers['user-agent'] || 'CBT-Client';
 
   try {
+    if (db.isUsingSupabase()) {
+      await db.forceRefreshFromSupabase();
+    }
     const userObj = db.findUserById(req.user!.id);
     if (!userObj) {
       return res.status(404).json({ success: false, message: 'Data akun siswa tidak ditemukan' });
@@ -2154,6 +2221,8 @@ app.post('/api/schedules/:id/start', authenticateToken, requireRole('student'), 
       ipAddress: clientIp,
       userAgent,
     });
+
+    await db.flush();
 
     return res.json({
       success: true,
@@ -2181,7 +2250,7 @@ app.get('/api/student-exam/status/:scheduleId', authenticateToken, requireRole('
 });
 
 // 43. POST /api/attempts/:id/answer (Student: autosave answer with out-of-order protection)
-app.post('/api/attempts/:id/answer', authenticateToken, requireRole('student'), (req: AuthenticatedRequest, res: Response) => {
+app.post('/api/attempts/:id/answer', authenticateToken, requireRole('student'), async (req: AuthenticatedRequest, res: Response) => {
   const { id } = req.params;
   const { questionId, selectedOptionIds, essayAnswer, isDoubtful, clientUpdatedAt } = req.body;
 
@@ -2190,13 +2259,31 @@ app.post('/api/attempts/:id/answer', authenticateToken, requireRole('student'), 
   }
 
   try {
-    const result = db.saveStudentAnswer(id, req.user!.id, {
-      questionId,
-      selectedOptionIds,
-      essayAnswer,
-      isDoubtful,
-      clientUpdatedAt,
-    });
+    let result;
+    try {
+      result = db.saveStudentAnswer(id, req.user!.id, {
+        questionId,
+        selectedOptionIds,
+        essayAnswer,
+        isDoubtful,
+        clientUpdatedAt,
+      });
+    } catch (err: any) {
+      if (db.isUsingSupabase() && String(err?.message || '').includes('tidak ditemukan')) {
+        await db.forceRefreshFromSupabase();
+        result = db.saveStudentAnswer(id, req.user!.id, {
+          questionId,
+          selectedOptionIds,
+          essayAnswer,
+          isDoubtful,
+          clientUpdatedAt,
+        });
+      } else {
+        throw err;
+      }
+    }
+
+    await db.flush();
 
     return res.json({ ...result });
   } catch (err: any) {
@@ -2205,12 +2292,16 @@ app.post('/api/attempts/:id/answer', authenticateToken, requireRole('student'), 
 });
 
 // 44. POST /api/attempts/:id/submit (Student or Proctor: submit exam)
-app.post('/api/attempts/:id/submit', authenticateToken, (req: AuthenticatedRequest, res: Response) => {
+app.post('/api/attempts/:id/submit', authenticateToken, async (req: AuthenticatedRequest, res: Response) => {
   const { id } = req.params;
   const clientIp = getClientIp(req);
+  const fallbackAnswers = req.body?.answers;
 
   try {
-    const result = db.submitStudentExam(id, req.user!.id, false);
+    if (db.isUsingSupabase()) {
+      await db.forceRefreshFromSupabase();
+    }
+    const result = db.submitStudentExam(id, req.user!.id, false, fallbackAnswers);
 
     db.addAuditLog({
       userId: req.user!.id,
@@ -2222,6 +2313,8 @@ app.post('/api/attempts/:id/submit', authenticateToken, (req: AuthenticatedReque
       ipAddress: clientIp,
       userAgent: req.headers['user-agent'] || 'Unknown',
     });
+
+    await db.flush();
 
     return res.json({
       success: true,

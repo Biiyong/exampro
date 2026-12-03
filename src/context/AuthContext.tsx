@@ -22,6 +22,13 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
 
   useEffect(() => {
     checkCurrentUser();
+    const handleSessionExpired = () => {
+      setUser(null);
+    };
+    window.addEventListener('cbt46-session-expired', handleSessionExpired);
+    return () => {
+      window.removeEventListener('cbt46-session-expired', handleSessionExpired);
+    };
   }, []);
 
   const checkCurrentUser = async () => {

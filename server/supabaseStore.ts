@@ -70,6 +70,7 @@ export class SupabaseStore {
   private client: SupabaseClient;
   private backupDir: string;
   private writeQueue: Promise<void> = Promise.resolve();
+  private lastWriteError: Error | null = null;
   private schemaEnsured = false;
 
   constructor() {
@@ -96,12 +97,19 @@ export class SupabaseStore {
     this.writeQueue = this.writeQueue
       .then(op)
       .catch((err) => {
-        console.error('[SupabaseStore] Async persistence error:', err?.message || err);
+        const errorObj = err instanceof Error ? err : new Error(String(err?.message || err));
+        this.lastWriteError = errorObj;
+        console.error('[SupabaseStore] Async persistence error:', errorObj.message);
       });
   }
 
   public async flush(): Promise<void> {
     await this.writeQueue;
+    if (this.lastWriteError) {
+      const err = this.lastWriteError;
+      this.lastWriteError = null;
+      throw err;
+    }
   }
 
   public async ensureSchemaIfDatabaseUrl(): Promise<void> {
@@ -1199,10 +1207,28 @@ export class SupabaseStore {
 
   public upsertAttempt(a: StudentExamAttempt, includeAnswers = false) {
     this.enqueue(async () => {
-      const { error } = await this.client.from('attempts').upsert(SupabaseStore.mapAttempt(a), { onConflict: 'id' });
-      if (error) throw new Error(error.message);
+      const mapped = SupabaseStore.mapAttempt(a);
+      let effectiveAttemptId = a.id;
+      const { error } = await this.client.from('attempts').upsert(mapped, { onConflict: 'id' });
+      if (error) {
+        if (error.message?.includes('schedule_id') || error.message?.includes('duplicate key')) {
+          const { id: _ignoreId, ...withoutId } = mapped;
+          const { data: updatedRows, error: updErr } = await this.client
+            .from('attempts')
+            .update(withoutId)
+            .eq('schedule_id', a.scheduleId)
+            .eq('student_id', a.studentId)
+            .select('id');
+          if (updErr) throw new Error(updErr.message);
+          if (updatedRows && updatedRows[0]?.id) {
+            effectiveAttemptId = updatedRows[0].id;
+          }
+        } else {
+          throw new Error(error.message);
+        }
+      }
       if (includeAnswers && a.answers) {
-        const rows = Object.values(a.answers).map((ans) => SupabaseStore.mapStudentAnswer(a.id, ans));
+        const rows = Object.values(a.answers).map((ans) => SupabaseStore.mapStudentAnswer(effectiveAttemptId, ans));
         if (rows.length > 0) {
           await this.batchUpsert('student_answers', rows, 'attempt_id,question_id');
         }
@@ -1275,8 +1301,20 @@ export class SupabaseStore {
 
   public upsertResult(r: ExamResultRecord) {
     this.enqueue(async () => {
-      const { error } = await this.client.from('results').upsert(SupabaseStore.mapResult(r), { onConflict: 'id' });
-      if (error) throw new Error(error.message);
+      const mapped = SupabaseStore.mapResult(r);
+      const { error } = await this.client.from('results').upsert(mapped, { onConflict: 'id' });
+      if (error) {
+        if (error.message?.includes('attempt_id') || error.message?.includes('duplicate key')) {
+          const { id: _ignoreId, ...withoutId } = mapped;
+          const { error: updErr } = await this.client
+            .from('results')
+            .update(withoutId)
+            .eq('attempt_id', r.attemptId);
+          if (updErr) throw new Error(updErr.message);
+          return;
+        }
+        throw new Error(error.message);
+      }
     });
   }
 

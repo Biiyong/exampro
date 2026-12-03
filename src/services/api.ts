@@ -32,16 +32,59 @@ import {
   SetupStatusResponse
 } from '../types/index.ts';
 
+const ACCESS_TOKEN_KEY = 'cbt46_access_token';
+const REFRESH_TOKEN_KEY = 'cbt46_refresh_token';
+
 let inMemoryAccessToken: string | null = null;
+let inMemoryRefreshToken: string | null = null;
+let refreshInFlightPromise: Promise<boolean> | null = null;
+
+function readBrowserStorage(key: string): string | null {
+  try {
+    return sessionStorage.getItem(key) || localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function writeBrowserStorage(key: string, value: string): void {
+  try {
+    sessionStorage.setItem(key, value);
+    localStorage.setItem(key, value);
+  } catch {
+    // ignore storage access issues
+  }
+}
 
 export const tokenStorage = {
-  getAccessToken: () => inMemoryAccessToken,
+  getAccessToken: (): string | null => {
+    if (!inMemoryAccessToken) {
+      inMemoryAccessToken = readBrowserStorage(ACCESS_TOKEN_KEY);
+    }
+    return inMemoryAccessToken;
+  },
   setAccessToken: (token: string) => {
     inMemoryAccessToken = token;
+    writeBrowserStorage(ACCESS_TOKEN_KEY, token);
+  },
+  getRefreshToken: (): string | null => {
+    if (!inMemoryRefreshToken) {
+      inMemoryRefreshToken = readBrowserStorage(REFRESH_TOKEN_KEY);
+    }
+    return inMemoryRefreshToken;
+  },
+  setRefreshToken: (token: string) => {
+    inMemoryRefreshToken = token;
+    writeBrowserStorage(REFRESH_TOKEN_KEY, token);
   },
   clear: () => {
     inMemoryAccessToken = null;
+    inMemoryRefreshToken = null;
     try {
+      sessionStorage.removeItem(ACCESS_TOKEN_KEY);
+      sessionStorage.removeItem(REFRESH_TOKEN_KEY);
+      localStorage.removeItem(ACCESS_TOKEN_KEY);
+      localStorage.removeItem(REFRESH_TOKEN_KEY);
       localStorage.removeItem('cbt46_token');
       localStorage.removeItem('cbt46_refresh');
       localStorage.removeItem('exampro_token');
@@ -93,27 +136,43 @@ async function request<T>(endpoint: string, options: RequestInit = {}): Promise<
 }
 
 export async function attemptTokenRefresh(): Promise<boolean> {
-  try {
-    const res = await fetch('/api/auth/refresh', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      credentials: 'include',
-      body: JSON.stringify({}),
-    });
-    if (!res.ok) {
-      tokenStorage.clear();
-      return false;
-    }
-    const data = await res.json();
-    if (data.accessToken) {
-      tokenStorage.setAccessToken(data.accessToken);
-      return true;
-    }
-    return false;
-  } catch {
-    tokenStorage.clear();
-    return false;
+  if (refreshInFlightPromise) {
+    return refreshInFlightPromise;
   }
+
+  refreshInFlightPromise = (async () => {
+    try {
+      const storedRefresh = tokenStorage.getRefreshToken();
+      const res = await fetch('/api/auth/refresh', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'include',
+        body: JSON.stringify(storedRefresh ? { refreshToken: storedRefresh } : {}),
+      });
+      if (!res.ok) {
+        tokenStorage.clear();
+        if (typeof window !== 'undefined') {
+          window.dispatchEvent(new CustomEvent('cbt46-session-expired'));
+        }
+        return false;
+      }
+      const data = await res.json();
+      if (data.accessToken) {
+        tokenStorage.setAccessToken(data.accessToken);
+        if (data.refreshToken) {
+          tokenStorage.setRefreshToken(data.refreshToken);
+        }
+        return true;
+      }
+      return false;
+    } catch {
+      return false;
+    } finally {
+      refreshInFlightPromise = null;
+    }
+  })();
+
+  return refreshInFlightPromise;
 }
 
 export const authApi = {
@@ -140,6 +199,7 @@ export const authApi = {
       body: JSON.stringify({ identifier, password }),
     });
     if (data.accessToken) tokenStorage.setAccessToken(data.accessToken);
+    if (data.refreshToken) tokenStorage.setRefreshToken(data.refreshToken);
     return data;
   },
 
@@ -164,23 +224,27 @@ export const authApi = {
       body: JSON.stringify({ nis, examPassword }),
     });
     if (data.accessToken) tokenStorage.setAccessToken(data.accessToken);
+    if (data.refreshToken) tokenStorage.setRefreshToken(data.refreshToken);
     return data;
   },
 
-  refresh: async (): Promise<{ success: boolean; accessToken: string; user: User }> => {
-    const data = await request<{ success: boolean; accessToken: string; user: User }>('/api/auth/refresh', {
+  refresh: async (): Promise<{ success: boolean; accessToken: string; refreshToken?: string; user: User }> => {
+    const storedRefresh = tokenStorage.getRefreshToken();
+    const data = await request<{ success: boolean; accessToken: string; refreshToken?: string; user: User }>('/api/auth/refresh', {
       method: 'POST',
-      body: JSON.stringify({}),
+      body: JSON.stringify(storedRefresh ? { refreshToken: storedRefresh } : {}),
     });
     if (data.accessToken) tokenStorage.setAccessToken(data.accessToken);
+    if (data.refreshToken) tokenStorage.setRefreshToken(data.refreshToken);
     return data;
   },
 
   logout: async (): Promise<void> => {
+    const storedRefresh = tokenStorage.getRefreshToken();
     try {
       await request('/api/auth/logout', {
         method: 'POST',
-        body: JSON.stringify({}),
+        body: JSON.stringify(storedRefresh ? { refreshToken: storedRefresh } : {}),
       });
     } finally {
       tokenStorage.clear();
@@ -659,7 +723,10 @@ export const examRunnerApi = {
     });
   },
 
-  submitExam: async (attemptId: string): Promise<{
+  submitExam: async (
+    attemptId: string,
+    answers?: Record<string, StudentAnswerRecord>
+  ): Promise<{
     success: boolean;
     message: string;
     attempt: StudentExamAttempt;
@@ -673,6 +740,7 @@ export const examRunnerApi = {
   }> => {
     return request(`/api/attempts/${attemptId}/submit`, {
       method: 'POST',
+      body: JSON.stringify(answers ? { answers } : {}),
     });
   },
 
