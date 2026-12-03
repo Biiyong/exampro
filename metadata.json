@@ -1,0 +1,6 @@
+{
+  "name": "CBT 46 - SMK Negeri 46 Jakarta",
+  "description": "CBT 46 — Computer Based Test SMK Negeri 46 Jakarta. Sistem Ujian Online terpadu untuk pengelolaan kelas, bank soal, ujian, jadwal, pengerjaan siswa, dan penilaian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
